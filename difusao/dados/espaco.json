@@ -1,0 +1,296 @@
+{
+  "modelo": "openai/clip-vit-large-patch14",
+  "molde": "a photo of a {palavra}",
+  "variacao_nas_3_direcoes": 0.327,
+  "semelhanca_media_no_mesmo_grupo": 0.769,
+  "semelhanca_media_entre_grupos": 0.683,
+  "vizinhos_de_capybara": [
+    {
+      "palavra": "guinea pig",
+      "traducao": "porquinho-da-índia",
+      "semelhanca": 0.796
+    },
+    {
+      "palavra": "beaver",
+      "traducao": "castor",
+      "semelhanca": 0.769
+    },
+    {
+      "palavra": "hamster",
+      "traducao": "hamster",
+      "semelhanca": 0.711
+    },
+    {
+      "palavra": "squirrel",
+      "traducao": "esquilo",
+      "semelhanca": 0.708
+    },
+    {
+      "palavra": "parrot",
+      "traducao": "papagaio",
+      "semelhanca": 0.65
+    }
+  ],
+  "pontos": [
+    {
+      "grupo": "roedores",
+      "palavra": "capybara",
+      "traducao": "capivara",
+      "xyz": [
+        -0.5606,
+        0.7573,
+        -0.3915
+      ]
+    },
+    {
+      "grupo": "roedores",
+      "palavra": "guinea pig",
+      "traducao": "porquinho-da-índia",
+      "xyz": [
+        -0.5219,
+        0.729,
+        -0.2197
+      ]
+    },
+    {
+      "grupo": "roedores",
+      "palavra": "hamster",
+      "traducao": "hamster",
+      "xyz": [
+        -0.198,
+        0.6322,
+        -0.0949
+      ]
+    },
+    {
+      "grupo": "roedores",
+      "palavra": "beaver",
+      "traducao": "castor",
+      "xyz": [
+        -0.3444,
+        0.5311,
+        -0.0875
+      ]
+    },
+    {
+      "grupo": "roedores",
+      "palavra": "mouse",
+      "traducao": "rato",
+      "xyz": [
+        0.0065,
+        0.4271,
+        0.0655
+      ]
+    },
+    {
+      "grupo": "roedores",
+      "palavra": "squirrel",
+      "traducao": "esquilo",
+      "xyz": [
+        -0.2946,
+        0.4215,
+        0.1257
+      ]
+    },
+    {
+      "grupo": "aves",
+      "palavra": "toucan",
+      "traducao": "tucano",
+      "xyz": [
+        -0.8893,
+        -0.6587,
+        0.0986
+      ]
+    },
+    {
+      "grupo": "aves",
+      "palavra": "parrot",
+      "traducao": "papagaio",
+      "xyz": [
+        -0.6302,
+        -0.3885,
+        0.1768
+      ]
+    },
+    {
+      "grupo": "aves",
+      "palavra": "macaw",
+      "traducao": "arara",
+      "xyz": [
+        -1.0,
+        -0.7422,
+        0.0793
+      ]
+    },
+    {
+      "grupo": "aves",
+      "palavra": "hummingbird",
+      "traducao": "beija-flor",
+      "xyz": [
+        -0.539,
+        -0.1548,
+        0.1647
+      ]
+    },
+    {
+      "grupo": "aves",
+      "palavra": "owl",
+      "traducao": "coruja",
+      "xyz": [
+        -0.3466,
+        -0.0512,
+        0.3191
+      ]
+    },
+    {
+      "grupo": "praia",
+      "palavra": "beach",
+      "traducao": "praia",
+      "xyz": [
+        0.4036,
+        -0.2696,
+        -0.2902
+      ]
+    },
+    {
+      "grupo": "praia",
+      "palavra": "sand",
+      "traducao": "areia",
+      "xyz": [
+        0.4263,
+        -0.0268,
+        -0.3547
+      ]
+    },
+    {
+      "grupo": "praia",
+      "palavra": "ocean wave",
+      "traducao": "onda",
+      "xyz": [
+        0.3307,
+        -0.2304,
+        -0.4014
+      ]
+    },
+    {
+      "grupo": "praia",
+      "palavra": "palm tree",
+      "traducao": "coqueiro",
+      "xyz": [
+        0.0188,
+        -0.3924,
+        -0.2704
+      ]
+    },
+    {
+      "grupo": "praia",
+      "palavra": "beach umbrella",
+      "traducao": "guarda-sol",
+      "xyz": [
+        0.4443,
+        -0.5371,
+        -0.8763
+      ]
+    },
+    {
+      "grupo": "comida",
+      "palavra": "cup of coffee",
+      "traducao": "café",
+      "xyz": [
+        0.4805,
+        -0.0944,
+        -0.1894
+      ]
+    },
+    {
+      "grupo": "comida",
+      "palavra": "banana",
+      "traducao": "banana",
+      "xyz": [
+        0.1092,
+        -0.1193,
+        -0.0067
+      ]
+    },
+    {
+      "grupo": "comida",
+      "palavra": "cheese bread",
+      "traducao": "pão de queijo",
+      "xyz": [
+        0.3513,
+        0.1908,
+        -0.3543
+      ]
+    },
+    {
+      "grupo": "comida",
+      "palavra": "rice and beans",
+      "traducao": "arroz com feijão",
+      "xyz": [
+        0.2656,
+        -0.0362,
+        -0.0579
+      ]
+    },
+    {
+      "grupo": "comida",
+      "palavra": "orange juice",
+      "traducao": "suco de laranja",
+      "xyz": [
+        0.3025,
+        -0.0153,
+        -0.2387
+      ]
+    },
+    {
+      "grupo": "rua",
+      "palavra": "car",
+      "traducao": "carro",
+      "xyz": [
+        0.4809,
+        -0.0277,
+        0.5409
+      ]
+    },
+    {
+      "grupo": "rua",
+      "palavra": "bus",
+      "traducao": "ônibus",
+      "xyz": [
+        0.4219,
+        -0.0071,
+        0.6391
+      ]
+    },
+    {
+      "grupo": "rua",
+      "palavra": "bicycle",
+      "traducao": "bicicleta",
+      "xyz": [
+        0.4184,
+        0.0802,
+        0.4576
+      ]
+    },
+    {
+      "grupo": "rua",
+      "palavra": "motorcycle",
+      "traducao": "moto",
+      "xyz": [
+        0.4044,
+        0.0126,
+        0.484
+      ]
+    },
+    {
+      "grupo": "rua",
+      "palavra": "truck",
+      "traducao": "caminhão",
+      "xyz": [
+        0.4597,
+        -0.0301,
+        0.6827
+      ]
+    }
+  ]
+}

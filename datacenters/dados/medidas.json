@@ -1,0 +1,25 @@
+{
+  "modelo": "mlx-community/Qwen3-4B-4bit",
+  "parametros": 4022468096,
+  "bits": 4,
+  "respostas": 107,
+  "pecasPorResposta": 248,
+  "paradoW": 7.49,
+  "gerandoW": 57.53,
+  "segundosMedidos": 300,
+  "relogioS": 299.9,
+  "pecasMedidas": 26523,
+  "pecasPorSegundo": 88.4,
+  "joulesPorPeca": 0.651,
+  "joulesPorPecaSoDoModelo": 0.566,
+  "whPorResposta": 0.0448,
+  "whPorRespostaSoDoModelo": 0.039,
+  "segundosPorResposta": 2.8,
+  "exemplo": {
+    "pergunta": "Dê três dicas para economizar energia em casa.",
+    "texto": "Claro! Aqui estão três dicas práticas para economizar energia em casa:\n\n1. **Use lâmpadas LED**: Lâmpadas LED consomem muito menos energia e duram mais do que as lâmpadas tradicionais, reduzindo o consumo e os custos de energia.\n\n2. **Desligue aparelhos quando não estiverem em uso**: Muitos aparelhos consomem energia mesmo quando estão desligados, como TVs, impressoras e computadores. Use o modo \"sleep\" ou desligue-os quando não estiverem sendo usados.\n\n3. **Efetue manutenções periódicas**: Mantenha o sistema de ar-condicionado e forno em bom estado, pois aparelhos bem mantidos são mais eficientes e consomem menos energia.",
+    "pecas": 178,
+    "segundos": 1.8
+  },
+  "medidoEm": "2026-12-24"
+}

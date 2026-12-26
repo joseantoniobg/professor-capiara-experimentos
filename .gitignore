@@ -1,0 +1,11 @@
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+# imagens que os scripts geram de novo
+difusao/dados/**/*.png
+difusao/dados/**/*.jpg
+redes/dados/digitos/
+redes/dados/miniatura/
+redes/dados/pesos/

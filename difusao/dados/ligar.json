@@ -1,0 +1,115 @@
+{
+  "modelo": "openai/clip-vit-large-patch14",
+  "figuras": [
+    {
+      "arquivo": "amostra/heroi/final.png",
+      "legenda": "a capybara wearing sunglasses",
+      "traducao": "uma capivara de óculos escuros"
+    },
+    {
+      "arquivo": "texto/figura-tucano.jpg",
+      "legenda": "a toucan on a branch",
+      "traducao": "um tucano num galho"
+    },
+    {
+      "arquivo": "texto/figura-cafe.jpg",
+      "legenda": "a cup of coffee",
+      "traducao": "uma xícara de café"
+    },
+    {
+      "arquivo": "texto/figura-bola.jpg",
+      "legenda": "a soccer ball on the grass",
+      "traducao": "uma bola de futebol na grama"
+    }
+  ],
+  "cosseno": [
+    [
+      0.3426,
+      0.0796,
+      0.1127,
+      0.1156
+    ],
+    [
+      0.0652,
+      0.2662,
+      0.1593,
+      0.1268
+    ],
+    [
+      0.053,
+      0.0918,
+      0.2255,
+      0.0945
+    ],
+    [
+      0.0778,
+      0.0943,
+      0.1139,
+      0.2641
+    ]
+  ],
+  "aposta": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "palavras": [
+    {
+      "palavra": "capybara",
+      "semelhanca_com_capybara": 1.0
+    },
+    {
+      "palavra": "rodent",
+      "semelhanca_com_capybara": 0.6663
+    },
+    {
+      "palavra": "guinea pig",
+      "semelhanca_com_capybara": 0.7895
+    },
+    {
+      "palavra": "hamster",
+      "semelhanca_com_capybara": 0.6566
+    },
+    {
+      "palavra": "dog",
+      "semelhanca_com_capybara": 0.709
+    },
+    {
+      "palavra": "sunglasses",
+      "semelhanca_com_capybara": 0.5602
+    },
+    {
+      "palavra": "beach",
+      "semelhanca_com_capybara": 0.5947
+    },
+    {
+      "palavra": "car",
+      "semelhanca_com_capybara": 0.6595
+    },
+    {
+      "palavra": "democracy",
+      "semelhanca_com_capybara": 0.6092
+    }
+  ]
+}

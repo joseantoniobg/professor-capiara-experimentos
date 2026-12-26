@@ -1,0 +1,6933 @@
+{
+ "comando": "uv run experimentos/medir.py",
+ "data": "2026-12-24",
+ "duracaoS": 570.27,
+ "saida": 0,
+ "maquina": {
+  "chip": "Apple M5 Pro",
+  "memoriaGB": 24,
+  "nucleos": 15
+ },
+ "linhas": [
+  {
+   "t": 0.86,
+   "texto": "carregando mlx-community/Qwen3-4B-4bit"
+  },
+  {
+   "t": 1.66,
+   "texto": "  4,0 bilhões de parâmetros, 4 bits cada"
+  },
+  {
+   "t": 4.08,
+   "texto": "medindo o computador parado"
+  },
+  {
+   "t": 90.22,
+   "texto": "  7,3 W"
+  },
+  {
+   "t": 150.11,
+   "texto": "  7,8 W"
+  },
+  {
+   "t": 210.17,
+   "texto": "  7,5 W"
+  },
+  {
+   "t": 210.17,
+   "texto": "medindo o modelo respondendo"
+  },
+  {
+   "t": 271.63,
+   "texto": "  resposta 1: 111 peças em 1,5 s"
+  },
+  {
+   "t": 274.33,
+   "texto": "  resposta 2: 223 peças em 2,7 s"
+  },
+  {
+   "t": 279.04,
+   "texto": "  resposta 3: 400 peças em 4,7 s"
+  },
+  {
+   "t": 280.53,
+   "texto": "  resposta 4: 143 peças em 1,5 s"
+  },
+  {
+   "t": 282.32,
+   "texto": "  resposta 5: 178 peças em 1,8 s"
+  },
+  {
+   "t": 284.74,
+   "texto": "  resposta 6: 241 peças em 2,4 s"
+  },
+  {
+   "t": 288.98,
+   "texto": "  resposta 7: 400 peças em 4,2 s"
+  },
+  {
+   "t": 290.86,
+   "texto": "  resposta 8: 182 peças em 1,9 s"
+  },
+  {
+   "t": 292.5,
+   "texto": "  resposta 9: 157 peças em 1,6 s"
+  },
+  {
+   "t": 294.14,
+   "texto": "  resposta 10: 143 peças em 1,6 s"
+  },
+  {
+   "t": 298.48,
+   "texto": "  resposta 11: 400 peças em 4,3 s"
+  },
+  {
+   "t": 300.35,
+   "texto": "  resposta 12: 185 peças em 1,8 s"
+  },
+  {
+   "t": 302.44,
+   "texto": "  resposta 13: 206 peças em 2,1 s"
+  },
+  {
+   "t": 305.13,
+   "texto": "  resposta 14: 266 peças em 2,7 s"
+  },
+  {
+   "t": 309.9,
+   "texto": "  resposta 15: 400 peças em 4,8 s"
+  },
+  {
+   "t": 311.83,
+   "texto": "  resposta 16: 157 peças em 1,9 s"
+  },
+  {
+   "t": 313.56,
+   "texto": "  resposta 17: 160 peças em 1,7 s"
+  },
+  {
+   "t": 315.56,
+   "texto": "  resposta 18: 194 peças em 2,0 s"
+  },
+  {
+   "t": 319.6,
+   "texto": "  resposta 19: 400 peças em 4,0 s"
+  },
+  {
+   "t": 321.35,
+   "texto": "  resposta 20: 155 peças em 1,7 s"
+  },
+  {
+   "t": 323.6,
+   "texto": "  resposta 21: 204 peças em 2,2 s"
+  },
+  {
+   "t": 326.18,
+   "texto": "  resposta 22: 256 peças em 2,6 s"
+  },
+  {
+   "t": 330.23,
+   "texto": "  resposta 23: 400 peças em 4,0 s"
+  },
+  {
+   "t": 331.99,
+   "texto": "  resposta 24: 152 peças em 1,7 s"
+  },
+  {
+   "t": 333.39,
+   "texto": "  resposta 25: 138 peças em 1,4 s"
+  },
+  {
+   "t": 335.16,
+   "texto": "  resposta 26: 171 peças em 1,8 s"
+  },
+  {
+   "t": 339.21,
+   "texto": "  resposta 27: 400 peças em 4,0 s"
+  },
+  {
+   "t": 340.85,
+   "texto": "  resposta 28: 155 peças em 1,6 s"
+  },
+  {
+   "t": 343.63,
+   "texto": "  resposta 29: 238 peças em 2,8 s"
+  },
+  {
+   "t": 346.69,
+   "texto": "  resposta 30: 302 peças em 3,0 s"
+  },
+  {
+   "t": 350.68,
+   "texto": "  resposta 31: 400 peças em 4,0 s"
+  },
+  {
+   "t": 352.64,
+   "texto": "  resposta 32: 172 peças em 1,9 s"
+  },
+  {
+   "t": 354.5,
+   "texto": "  resposta 33: 169 peças em 1,8 s"
+  },
+  {
+   "t": 356.31,
+   "texto": "  resposta 34: 179 peças em 1,8 s"
+  },
+  {
+   "t": 360.35,
+   "texto": "  resposta 35: 400 peças em 4,0 s"
+  },
+  {
+   "t": 362.27,
+   "texto": "  resposta 36: 176 peças em 1,9 s"
+  },
+  {
+   "t": 364.45,
+   "texto": "  resposta 37: 213 peças em 2,2 s"
+  },
+  {
+   "t": 367.2,
+   "texto": "  resposta 38: 275 peças em 2,7 s"
+  },
+  {
+   "t": 371.39,
+   "texto": "  resposta 39: 400 peças em 4,2 s"
+  },
+  {
+   "t": 373.92,
+   "texto": "  resposta 40: 210 peças em 2,5 s"
+  },
+  {
+   "t": 375.52,
+   "texto": "  resposta 41: 133 peças em 1,6 s"
+  },
+  {
+   "t": 377.38,
+   "texto": "  resposta 42: 183 peças em 1,8 s"
+  },
+  {
+   "t": 381.92,
+   "texto": "  resposta 43: 400 peças em 4,5 s"
+  },
+  {
+   "t": 384.13,
+   "texto": "  resposta 44: 183 peças em 2,2 s"
+  },
+  {
+   "t": 386.51,
+   "texto": "  resposta 45: 207 peças em 2,4 s"
+  },
+  {
+   "t": 389.08,
+   "texto": "  resposta 46: 253 peças em 2,5 s"
+  },
+  {
+   "t": 393.12,
+   "texto": "  resposta 47: 400 peças em 4,0 s"
+  },
+  {
+   "t": 395.08,
+   "texto": "  resposta 48: 171 peças em 2,0 s"
+  },
+  {
+   "t": 396.64,
+   "texto": "  resposta 49: 131 peças em 1,5 s"
+  },
+  {
+   "t": 398.97,
+   "texto": "  resposta 50: 202 peças em 2,3 s"
+  },
+  {
+   "t": 403.06,
+   "texto": "  resposta 51: 400 peças em 4,1 s"
+  },
+  {
+   "t": 405.07,
+   "texto": "  resposta 52: 160 peças em 2,0 s"
+  },
+  {
+   "t": 408.3,
+   "texto": "  resposta 53: 261 peças em 3,2 s"
+  },
+  {
+   "t": 411.88,
+   "texto": "  resposta 54: 298 peças em 3,6 s"
+  },
+  {
+   "t": 416.32,
+   "texto": "  resposta 55: 400 peças em 4,4 s"
+  },
+  {
+   "t": 417.98,
+   "texto": "  resposta 56: 144 peças em 1,6 s"
+  },
+  {
+   "t": 420.13,
+   "texto": "  resposta 57: 177 peças em 2,1 s"
+  },
+  {
+   "t": 422.89,
+   "texto": "  resposta 58: 224 peças em 2,7 s"
+  },
+  {
+   "t": 427.37,
+   "texto": "  resposta 59: 400 peças em 4,4 s"
+  },
+  {
+   "t": 429.7,
+   "texto": "  resposta 60: 200 peças em 2,3 s"
+  },
+  {
+   "t": 432.72,
+   "texto": "  resposta 61: 291 peças em 3,0 s"
+  },
+  {
+   "t": 436.17,
+   "texto": "  resposta 62: 317 peças em 3,4 s"
+  },
+  {
+   "t": 440.64,
+   "texto": "  resposta 63: 400 peças em 4,4 s"
+  },
+  {
+   "t": 443.13,
+   "texto": "  resposta 64: 219 peças em 2,5 s"
+  },
+  {
+   "t": 444.74,
+   "texto": "  resposta 65: 138 peças em 1,6 s"
+  },
+  {
+   "t": 449.76,
+   "texto": "  resposta 66: 400 peças em 5,0 s"
+  },
+  {
+   "t": 454.46,
+   "texto": "  resposta 67: 400 peças em 4,7 s"
+  },
+  {
+   "t": 456.35,
+   "texto": "  resposta 68: 171 peças em 1,9 s"
+  },
+  {
+   "t": 458.52,
+   "texto": "  resposta 69: 198 peças em 2,1 s"
+  },
+  {
+   "t": 461.46,
+   "texto": "  resposta 70: 223 peças em 2,9 s"
+  },
+  {
+   "t": 465.98,
+   "texto": "  resposta 71: 400 peças em 4,5 s"
+  },
+  {
+   "t": 467.71,
+   "texto": "  resposta 72: 161 peças em 1,7 s"
+  },
+  {
+   "t": 469.26,
+   "texto": "  resposta 73: 140 peças em 1,5 s"
+  },
+  {
+   "t": 472.38,
+   "texto": "  resposta 74: 236 peças em 3,1 s"
+  },
+  {
+   "t": 477.09,
+   "texto": "  resposta 75: 400 peças em 4,7 s"
+  },
+  {
+   "t": 479.55,
+   "texto": "  resposta 76: 218 peças em 2,4 s"
+  },
+  {
+   "t": 481.86,
+   "texto": "  resposta 77: 190 peças em 2,3 s"
+  },
+  {
+   "t": 484.73,
+   "texto": "  resposta 78: 250 peças em 2,8 s"
+  },
+  {
+   "t": 489.71,
+   "texto": "  resposta 79: 400 peças em 5,0 s"
+  },
+  {
+   "t": 491.44,
+   "texto": "  resposta 80: 152 peças em 1,7 s"
+  },
+  {
+   "t": 493.17,
+   "texto": "  resposta 81: 152 peças em 1,7 s"
+  },
+  {
+   "t": 495.55,
+   "texto": "  resposta 82: 209 peças em 2,4 s"
+  },
+  {
+   "t": 500.77,
+   "texto": "  resposta 83: 400 peças em 5,2 s"
+  },
+  {
+   "t": 502.88,
+   "texto": "  resposta 84: 167 peças em 2,1 s"
+  },
+  {
+   "t": 505.11,
+   "texto": "  resposta 85: 202 peças em 2,2 s"
+  },
+  {
+   "t": 508.09,
+   "texto": "  resposta 86: 265 peças em 2,9 s"
+  },
+  {
+   "t": 512.75,
+   "texto": "  resposta 87: 400 peças em 4,6 s"
+  },
+  {
+   "t": 514.55,
+   "texto": "  resposta 88: 150 peças em 1,8 s"
+  },
+  {
+   "t": 516.35,
+   "texto": "  resposta 89: 160 peças em 1,8 s"
+  },
+  {
+   "t": 518.37,
+   "texto": "  resposta 90: 180 peças em 2,0 s"
+  },
+  {
+   "t": 523.06,
+   "texto": "  resposta 91: 400 peças em 4,7 s"
+  },
+  {
+   "t": 524.86,
+   "texto": "  resposta 92: 157 peças em 1,8 s"
+  },
+  {
+   "t": 527.4,
+   "texto": "  resposta 93: 223 peças em 2,5 s"
+  },
+  {
+   "t": 530.64,
+   "texto": "  resposta 94: 287 peças em 3,2 s"
+  },
+  {
+   "t": 535.89,
+   "texto": "  resposta 95: 400 peças em 5,2 s"
+  },
+  {
+   "t": 538.24,
+   "texto": "  resposta 96: 176 peças em 2,3 s"
+  },
+  {
+   "t": 539.96,
+   "texto": "  resposta 97: 142 peças em 1,7 s"
+  },
+  {
+   "t": 542.33,
+   "texto": "  resposta 98: 209 peças em 2,3 s"
+  },
+  {
+   "t": 546.98,
+   "texto": "  resposta 99: 400 peças em 4,6 s"
+  },
+  {
+   "t": 548.82,
+   "texto": "  resposta 100: 151 peças em 1,8 s"
+  },
+  {
+   "t": 551.18,
+   "texto": "  resposta 101: 200 peças em 2,3 s"
+  },
+  {
+   "t": 555.37,
+   "texto": "  resposta 102: 296 peças em 4,2 s"
+  },
+  {
+   "t": 560.25,
+   "texto": "  resposta 103: 400 peças em 4,9 s"
+  },
+  {
+   "t": 562.2,
+   "texto": "  resposta 104: 176 peças em 1,9 s"
+  },
+  {
+   "t": 563.74,
+   "texto": "  resposta 105: 141 peças em 1,5 s"
+  },
+  {
+   "t": 565.26,
+   "texto": "  resposta 106: 138 peças em 1,5 s"
+  },
+  {
+   "t": 570.09,
+   "texto": "  resposta 107: 400 peças em 4,8 s"
+  },
+  {
+   "t": 570.11,
+   "texto": "parado: 7,5 W · respondendo: 57,5 W"
+  },
+  {
+   "t": 570.11,
+   "texto": "88,4 peças por segundo · 0,0448 Wh por resposta de 248 peças"
+  },
+  {
+   "t": 570.11,
+   "texto": "salvo em dados/medidas.json"
+  }
+ ],
+ "amostras": [
+  {
+   "t": 0.0,
+   "cpu": 0,
+   "memMB": 5,
+   "processos": 1
+  },
+  {
+   "t": 0.52,
+   "cpu": 47,
+   "memMB": 87,
+   "processos": 2
+  },
+  {
+   "t": 1.04,
+   "cpu": 39,
+   "memMB": 99,
+   "processos": 2
+  },
+  {
+   "t": 1.57,
+   "cpu": 91,
+   "memMB": 1721,
+   "processos": 2
+  },
+  {
+   "t": 2.13,
+   "cpu": 49,
+   "memMB": 1295,
+   "processos": 2
+  },
+  {
+   "t": 2.65,
+   "cpu": 15,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 3.17,
+   "cpu": 33,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 3.69,
+   "cpu": 31,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 4.21,
+   "cpu": 24,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 4.75,
+   "cpu": 7,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 5.29,
+   "cpu": 4,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 5.83,
+   "cpu": 1,
+   "memMB": 1300,
+   "processos": 3
+  },
+  {
+   "t": 6.37,
+   "cpu": 2,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 6.91,
+   "cpu": 2,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 7.45,
+   "cpu": 2,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 8.0,
+   "cpu": 4,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 8.54,
+   "cpu": 3,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 9.08,
+   "cpu": 4,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 9.61,
+   "cpu": 2,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 10.16,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 10.7,
+   "cpu": 2,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 11.25,
+   "cpu": 3,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 11.8,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 12.34,
+   "cpu": 3,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 12.88,
+   "cpu": 1,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 13.41,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 3
+  },
+  {
+   "t": 13.95,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 14.5,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 15.04,
+   "cpu": 4,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 15.58,
+   "cpu": 3,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 16.11,
+   "cpu": 4,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 16.65,
+   "cpu": 2,
+   "memMB": 1301,
+   "processos": 3
+  },
+  {
+   "t": 17.17,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 17.71,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 18.26,
+   "cpu": 3,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 18.8,
+   "cpu": 4,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 19.34,
+   "cpu": 3,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 19.87,
+   "cpu": 1,
+   "memMB": 1301,
+   "processos": 3
+  },
+  {
+   "t": 20.4,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 20.94,
+   "cpu": 1,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 21.49,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 22.03,
+   "cpu": 3,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 22.58,
+   "cpu": 3,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 23.12,
+   "cpu": 3,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 23.66,
+   "cpu": 1,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 24.19,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 24.73,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 25.28,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 25.83,
+   "cpu": 4,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 26.37,
+   "cpu": 3,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 26.91,
+   "cpu": 3,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 27.45,
+   "cpu": 2,
+   "memMB": 1301,
+   "processos": 3
+  },
+  {
+   "t": 27.98,
+   "cpu": 1,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 28.53,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 29.07,
+   "cpu": 3,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 29.61,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 30.16,
+   "cpu": 4,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 30.69,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 31.22,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 31.77,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 32.31,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 32.85,
+   "cpu": 4,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 33.39,
+   "cpu": 3,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 33.94,
+   "cpu": 3,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 34.47,
+   "cpu": 2,
+   "memMB": 1302,
+   "processos": 3
+  },
+  {
+   "t": 35.01,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 35.55,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 36.09,
+   "cpu": 3,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 36.64,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 37.17,
+   "cpu": 4,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 37.71,
+   "cpu": 2,
+   "memMB": 1301,
+   "processos": 3
+  },
+  {
+   "t": 38.24,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 38.78,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 39.33,
+   "cpu": 2,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 39.87,
+   "cpu": 4,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 40.41,
+   "cpu": 3,
+   "memMB": 1300,
+   "processos": 2
+  },
+  {
+   "t": 40.95,
+   "cpu": 3,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 41.49,
+   "cpu": 2,
+   "memMB": 1301,
+   "processos": 3
+  },
+  {
+   "t": 42.03,
+   "cpu": 1,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 42.57,
+   "cpu": 2,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 43.11,
+   "cpu": 3,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 43.65,
+   "cpu": 2,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 44.19,
+   "cpu": 4,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 44.74,
+   "cpu": 1,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 45.27,
+   "cpu": 2,
+   "memMB": 1301,
+   "processos": 3
+  },
+  {
+   "t": 45.8,
+   "cpu": 2,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 46.35,
+   "cpu": 2,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 46.89,
+   "cpu": 3,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 47.43,
+   "cpu": 3,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 47.97,
+   "cpu": 3,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 48.51,
+   "cpu": 2,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 49.04,
+   "cpu": 1,
+   "memMB": 1299,
+   "processos": 3
+  },
+  {
+   "t": 49.58,
+   "cpu": 2,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 50.12,
+   "cpu": 3,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 50.66,
+   "cpu": 2,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 51.2,
+   "cpu": 4,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 51.75,
+   "cpu": 1,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 52.28,
+   "cpu": 2,
+   "memMB": 1301,
+   "processos": 3
+  },
+  {
+   "t": 52.82,
+   "cpu": 2,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 53.37,
+   "cpu": 2,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 53.91,
+   "cpu": 2,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 54.45,
+   "cpu": 2,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 54.99,
+   "cpu": 4,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 55.54,
+   "cpu": 2,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 56.07,
+   "cpu": 3,
+   "memMB": 1301,
+   "processos": 3
+  },
+  {
+   "t": 56.6,
+   "cpu": 2,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 57.14,
+   "cpu": 2,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 57.68,
+   "cpu": 2,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 58.23,
+   "cpu": 3,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 58.77,
+   "cpu": 4,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 59.31,
+   "cpu": 4,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 59.84,
+   "cpu": 2,
+   "memMB": 1301,
+   "processos": 3
+  },
+  {
+   "t": 60.38,
+   "cpu": 2,
+   "memMB": 1299,
+   "processos": 2
+  },
+  {
+   "t": 60.92,
+   "cpu": 3,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 61.47,
+   "cpu": 2,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 62.01,
+   "cpu": 4,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 62.55,
+   "cpu": 1,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 63.09,
+   "cpu": 4,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 63.62,
+   "cpu": 2,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 64.16,
+   "cpu": 2,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 64.71,
+   "cpu": 2,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 65.25,
+   "cpu": 3,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 65.79,
+   "cpu": 3,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 66.33,
+   "cpu": 3,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 66.87,
+   "cpu": 1,
+   "memMB": 1299,
+   "processos": 3
+  },
+  {
+   "t": 67.4,
+   "cpu": 2,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 67.94,
+   "cpu": 3,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 68.49,
+   "cpu": 2,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 69.03,
+   "cpu": 3,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 69.57,
+   "cpu": 3,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 70.11,
+   "cpu": 4,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 70.64,
+   "cpu": 2,
+   "memMB": 1299,
+   "processos": 3
+  },
+  {
+   "t": 71.18,
+   "cpu": 2,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 71.73,
+   "cpu": 2,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 72.27,
+   "cpu": 2,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 72.81,
+   "cpu": 4,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 73.36,
+   "cpu": 4,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 73.9,
+   "cpu": 2,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 74.43,
+   "cpu": 2,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 74.97,
+   "cpu": 2,
+   "memMB": 1297,
+   "processos": 2
+  },
+  {
+   "t": 75.51,
+   "cpu": 2,
+   "memMB": 1066,
+   "processos": 2
+  },
+  {
+   "t": 76.48,
+   "cpu": 1,
+   "memMB": 265,
+   "processos": 2
+  },
+  {
+   "t": 77.02,
+   "cpu": 1,
+   "memMB": 157,
+   "processos": 2
+  },
+  {
+   "t": 77.54,
+   "cpu": 1,
+   "memMB": 157,
+   "processos": 2
+  },
+  {
+   "t": 78.06,
+   "cpu": 1,
+   "memMB": 157,
+   "processos": 2
+  },
+  {
+   "t": 78.59,
+   "cpu": 2,
+   "memMB": 157,
+   "processos": 2
+  },
+  {
+   "t": 79.11,
+   "cpu": 1,
+   "memMB": 157,
+   "processos": 2
+  },
+  {
+   "t": 79.63,
+   "cpu": 2,
+   "memMB": 157,
+   "processos": 2
+  },
+  {
+   "t": 80.16,
+   "cpu": 2,
+   "memMB": 157,
+   "processos": 2
+  },
+  {
+   "t": 80.69,
+   "cpu": 1,
+   "memMB": 157,
+   "processos": 2
+  },
+  {
+   "t": 81.22,
+   "cpu": 3,
+   "memMB": 159,
+   "processos": 3
+  },
+  {
+   "t": 81.75,
+   "cpu": 1,
+   "memMB": 157,
+   "processos": 2
+  },
+  {
+   "t": 82.28,
+   "cpu": 1,
+   "memMB": 157,
+   "processos": 2
+  },
+  {
+   "t": 82.81,
+   "cpu": 2,
+   "memMB": 157,
+   "processos": 2
+  },
+  {
+   "t": 83.34,
+   "cpu": 2,
+   "memMB": 157,
+   "processos": 2
+  },
+  {
+   "t": 83.87,
+   "cpu": 1,
+   "memMB": 157,
+   "processos": 2
+  },
+  {
+   "t": 84.4,
+   "cpu": 2,
+   "memMB": 157,
+   "processos": 2
+  },
+  {
+   "t": 84.94,
+   "cpu": 2,
+   "memMB": 157,
+   "processos": 2
+  },
+  {
+   "t": 85.46,
+   "cpu": 1,
+   "memMB": 157,
+   "processos": 2
+  },
+  {
+   "t": 85.99,
+   "cpu": 1,
+   "memMB": 159,
+   "processos": 3
+  },
+  {
+   "t": 86.52,
+   "cpu": 1,
+   "memMB": 157,
+   "processos": 2
+  },
+  {
+   "t": 87.06,
+   "cpu": 1,
+   "memMB": 157,
+   "processos": 2
+  },
+  {
+   "t": 87.59,
+   "cpu": 2,
+   "memMB": 157,
+   "processos": 2
+  },
+  {
+   "t": 88.13,
+   "cpu": 1,
+   "memMB": 157,
+   "processos": 2
+  },
+  {
+   "t": 88.66,
+   "cpu": 1,
+   "memMB": 157,
+   "processos": 2
+  },
+  {
+   "t": 89.19,
+   "cpu": 2,
+   "memMB": 157,
+   "processos": 2
+  },
+  {
+   "t": 89.73,
+   "cpu": 1,
+   "memMB": 157,
+   "processos": 2
+  },
+  {
+   "t": 90.25,
+   "cpu": 3,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 90.77,
+   "cpu": 1,
+   "memMB": 159,
+   "processos": 3
+  },
+  {
+   "t": 91.29,
+   "cpu": 1,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 91.82,
+   "cpu": 1,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 92.36,
+   "cpu": 1,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 92.9,
+   "cpu": 1,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 93.44,
+   "cpu": 2,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 93.98,
+   "cpu": 2,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 94.52,
+   "cpu": 2,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 95.05,
+   "cpu": 1,
+   "memMB": 159,
+   "processos": 3
+  },
+  {
+   "t": 95.58,
+   "cpu": 1,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 96.12,
+   "cpu": 1,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 96.65,
+   "cpu": 1,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 97.19,
+   "cpu": 2,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 97.73,
+   "cpu": 1,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 98.27,
+   "cpu": 2,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 98.81,
+   "cpu": 2,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 99.34,
+   "cpu": 1,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 99.86,
+   "cpu": 1,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 100.4,
+   "cpu": 1,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 100.93,
+   "cpu": 1,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 101.48,
+   "cpu": 2,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 102.02,
+   "cpu": 2,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 102.56,
+   "cpu": 3,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 103.09,
+   "cpu": 1,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 103.62,
+   "cpu": 1,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 104.16,
+   "cpu": 1,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 104.7,
+   "cpu": 2,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 105.25,
+   "cpu": 1,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 105.79,
+   "cpu": 2,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 106.33,
+   "cpu": 2,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 106.86,
+   "cpu": 1,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 107.39,
+   "cpu": 1,
+   "memMB": 158,
+   "processos": 3
+  },
+  {
+   "t": 107.93,
+   "cpu": 1,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 108.47,
+   "cpu": 2,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 109.01,
+   "cpu": 1,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 109.55,
+   "cpu": 2,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 110.09,
+   "cpu": 2,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 110.62,
+   "cpu": 2,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 111.15,
+   "cpu": 1,
+   "memMB": 159,
+   "processos": 3
+  },
+  {
+   "t": 111.69,
+   "cpu": 1,
+   "memMB": 158,
+   "processos": 2
+  },
+  {
+   "t": 112.23,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 112.77,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 113.3,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 113.84,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 114.38,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 114.91,
+   "cpu": 1,
+   "memMB": 148,
+   "processos": 3
+  },
+  {
+   "t": 115.44,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 115.99,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 116.53,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 117.07,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 117.62,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 118.16,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 118.69,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 119.22,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 119.74,
+   "cpu": 1,
+   "memMB": 148,
+   "processos": 3
+  },
+  {
+   "t": 120.28,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 120.81,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 121.35,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 121.88,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 122.42,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 122.95,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 123.48,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 124.01,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 124.54,
+   "cpu": 1,
+   "memMB": 148,
+   "processos": 3
+  },
+  {
+   "t": 125.07,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 125.6,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 126.14,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 126.67,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 127.2,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 127.74,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 128.27,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 128.79,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 129.32,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 129.85,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 130.38,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 130.91,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 131.44,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 131.98,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 132.51,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 133.04,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 133.57,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 134.1,
+   "cpu": 1,
+   "memMB": 148,
+   "processos": 3
+  },
+  {
+   "t": 134.62,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 135.15,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 135.69,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 136.22,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 136.75,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 137.28,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 137.81,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 138.34,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 138.87,
+   "cpu": 1,
+   "memMB": 148,
+   "processos": 3
+  },
+  {
+   "t": 139.39,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 139.93,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 140.46,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 140.99,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 141.53,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 142.06,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 142.59,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 143.12,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 143.65,
+   "cpu": 1,
+   "memMB": 148,
+   "processos": 3
+  },
+  {
+   "t": 144.17,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 144.71,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 145.24,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 145.77,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 146.3,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 146.83,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 147.37,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 147.89,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 148.41,
+   "cpu": 6,
+   "memMB": 148,
+   "processos": 3
+  },
+  {
+   "t": 148.94,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 149.47,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 150.0,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 150.53,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 151.07,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 151.6,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 152.12,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 152.65,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 153.18,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 153.71,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 154.24,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 154.78,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 155.31,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 155.83,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 156.36,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 156.89,
+   "cpu": 1,
+   "memMB": 147,
+   "processos": 3
+  },
+  {
+   "t": 157.42,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 157.95,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 158.47,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 159.01,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 159.54,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 160.07,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 160.59,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 161.12,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 161.64,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 162.17,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 162.71,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 163.24,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 163.77,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 164.3,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 164.83,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 165.36,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 165.89,
+   "cpu": 1,
+   "memMB": 148,
+   "processos": 3
+  },
+  {
+   "t": 166.42,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 166.95,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 167.48,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 168.0,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 168.53,
+   "cpu": 1,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 169.05,
+   "cpu": 0,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 169.57,
+   "cpu": 2,
+   "memMB": 146,
+   "processos": 2
+  },
+  {
+   "t": 170.1,
+   "cpu": 1,
+   "memMB": 142,
+   "processos": 2
+  },
+  {
+   "t": 170.62,
+   "cpu": 1,
+   "memMB": 108,
+   "processos": 2
+  },
+  {
+   "t": 171.15,
+   "cpu": 1,
+   "memMB": 108,
+   "processos": 2
+  },
+  {
+   "t": 171.69,
+   "cpu": 1,
+   "memMB": 108,
+   "processos": 2
+  },
+  {
+   "t": 172.22,
+   "cpu": 1,
+   "memMB": 88,
+   "processos": 2
+  },
+  {
+   "t": 172.76,
+   "cpu": 2,
+   "memMB": 88,
+   "processos": 2
+  },
+  {
+   "t": 173.29,
+   "cpu": 2,
+   "memMB": 75,
+   "processos": 2
+  },
+  {
+   "t": 173.82,
+   "cpu": 2,
+   "memMB": 64,
+   "processos": 2
+  },
+  {
+   "t": 174.35,
+   "cpu": 2,
+   "memMB": 64,
+   "processos": 2
+  },
+  {
+   "t": 174.88,
+   "cpu": 1,
+   "memMB": 64,
+   "processos": 2
+  },
+  {
+   "t": 175.4,
+   "cpu": 1,
+   "memMB": 66,
+   "processos": 3
+  },
+  {
+   "t": 175.93,
+   "cpu": 1,
+   "memMB": 64,
+   "processos": 2
+  },
+  {
+   "t": 176.46,
+   "cpu": 1,
+   "memMB": 54,
+   "processos": 2
+  },
+  {
+   "t": 176.99,
+   "cpu": 1,
+   "memMB": 54,
+   "processos": 2
+  },
+  {
+   "t": 177.51,
+   "cpu": 2,
+   "memMB": 54,
+   "processos": 2
+  },
+  {
+   "t": 178.05,
+   "cpu": 2,
+   "memMB": 54,
+   "processos": 2
+  },
+  {
+   "t": 178.57,
+   "cpu": 2,
+   "memMB": 54,
+   "processos": 2
+  },
+  {
+   "t": 179.1,
+   "cpu": 2,
+   "memMB": 54,
+   "processos": 2
+  },
+  {
+   "t": 179.63,
+   "cpu": 1,
+   "memMB": 51,
+   "processos": 3
+  },
+  {
+   "t": 180.16,
+   "cpu": 1,
+   "memMB": 49,
+   "processos": 2
+  },
+  {
+   "t": 180.69,
+   "cpu": 0,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 181.22,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 181.76,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 182.29,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 182.82,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 183.35,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 183.9,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 184.43,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 184.96,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 185.48,
+   "cpu": 1,
+   "memMB": 47,
+   "processos": 3
+  },
+  {
+   "t": 186.01,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 186.54,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 187.08,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 187.6,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 188.14,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 188.67,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 189.19,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 189.72,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 190.25,
+   "cpu": 1,
+   "memMB": 47,
+   "processos": 3
+  },
+  {
+   "t": 190.77,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 191.3,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 191.84,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 192.37,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 192.9,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 193.43,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 193.95,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 194.48,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 195.0,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 195.53,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 196.07,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 196.6,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 197.13,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 197.65,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 198.19,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 198.72,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 199.24,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 199.77,
+   "cpu": 1,
+   "memMB": 47,
+   "processos": 3
+  },
+  {
+   "t": 200.3,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 200.82,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 201.35,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 201.89,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 202.42,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 202.95,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 203.48,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 204.0,
+   "cpu": 1,
+   "memMB": 47,
+   "processos": 3
+  },
+  {
+   "t": 204.53,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 205.06,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 205.6,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 206.13,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 206.67,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 207.2,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 207.72,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 208.25,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 208.78,
+   "cpu": 1,
+   "memMB": 47,
+   "processos": 3
+  },
+  {
+   "t": 209.3,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 209.83,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 210.37,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 210.9,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 211.43,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 211.96,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 212.49,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 213.02,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 213.54,
+   "cpu": 1,
+   "memMB": 47,
+   "processos": 3
+  },
+  {
+   "t": 214.07,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 214.6,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 215.14,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 215.67,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 216.19,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 216.73,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 217.25,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 217.78,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 218.3,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 218.83,
+   "cpu": 1,
+   "memMB": 47,
+   "processos": 3
+  },
+  {
+   "t": 219.35,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 219.88,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 220.42,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 220.94,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 221.46,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 222.0,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 222.53,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 223.06,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 223.58,
+   "cpu": 1,
+   "memMB": 47,
+   "processos": 3
+  },
+  {
+   "t": 224.11,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 224.64,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 225.18,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 225.71,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 226.24,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 226.78,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 227.31,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 227.83,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 228.36,
+   "cpu": 9,
+   "memMB": 47,
+   "processos": 3
+  },
+  {
+   "t": 228.89,
+   "cpu": 1,
+   "memMB": 48,
+   "processos": 3
+  },
+  {
+   "t": 229.43,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 229.96,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 230.49,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 231.02,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 231.56,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 232.09,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 232.61,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 233.14,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 233.66,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 234.19,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 234.73,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 235.26,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 235.79,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 236.32,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 236.85,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 237.39,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 237.92,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 238.44,
+   "cpu": 1,
+   "memMB": 46,
+   "processos": 3
+  },
+  {
+   "t": 238.97,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 239.51,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 240.05,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 240.58,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 241.12,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 241.66,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 242.19,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 242.72,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 243.25,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 243.77,
+   "cpu": 1,
+   "memMB": 47,
+   "processos": 3
+  },
+  {
+   "t": 244.3,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 244.83,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 245.36,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 245.89,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 246.42,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 246.96,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 247.49,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 248.02,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 248.54,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 249.07,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 249.61,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 250.14,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 250.67,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 251.2,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 251.74,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 252.26,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 252.79,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 253.31,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 253.84,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 254.38,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 254.91,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 255.44,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 255.96,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 256.49,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 257.02,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 257.55,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 258.07,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 258.6,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 259.13,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 259.67,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 260.19,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 260.72,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 261.25,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 261.78,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 262.31,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 262.83,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 263.36,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 263.89,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 264.42,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 264.95,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 265.48,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 266.01,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 266.54,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 267.07,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 267.59,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 268.12,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 268.66,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 269.18,
+   "cpu": 1,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 269.71,
+   "cpu": 2,
+   "memMB": 45,
+   "processos": 2
+  },
+  {
+   "t": 270.24,
+   "cpu": 2,
+   "memMB": 63,
+   "processos": 2
+  },
+  {
+   "t": 270.76,
+   "cpu": 49,
+   "memMB": 66,
+   "processos": 2
+  },
+  {
+   "t": 271.28,
+   "cpu": 34,
+   "memMB": 67,
+   "processos": 2
+  },
+  {
+   "t": 271.8,
+   "cpu": 41,
+   "memMB": 69,
+   "processos": 2
+  },
+  {
+   "t": 272.33,
+   "cpu": 42,
+   "memMB": 69,
+   "processos": 2
+  },
+  {
+   "t": 272.85,
+   "cpu": 42,
+   "memMB": 70,
+   "processos": 2
+  },
+  {
+   "t": 273.38,
+   "cpu": 44,
+   "memMB": 70,
+   "processos": 2
+  },
+  {
+   "t": 273.91,
+   "cpu": 48,
+   "memMB": 70,
+   "processos": 2
+  },
+  {
+   "t": 274.43,
+   "cpu": 44,
+   "memMB": 71,
+   "processos": 2
+  },
+  {
+   "t": 274.95,
+   "cpu": 39,
+   "memMB": 71,
+   "processos": 2
+  },
+  {
+   "t": 275.48,
+   "cpu": 37,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 276.0,
+   "cpu": 42,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 276.53,
+   "cpu": 48,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 277.05,
+   "cpu": 46,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 277.58,
+   "cpu": 46,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 278.11,
+   "cpu": 48,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 278.63,
+   "cpu": 42,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 279.16,
+   "cpu": 47,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 279.68,
+   "cpu": 45,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 280.21,
+   "cpu": 48,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 280.73,
+   "cpu": 45,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 281.26,
+   "cpu": 44,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 281.78,
+   "cpu": 49,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 282.31,
+   "cpu": 51,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 282.83,
+   "cpu": 43,
+   "memMB": 75,
+   "processos": 2
+  },
+  {
+   "t": 283.36,
+   "cpu": 48,
+   "memMB": 75,
+   "processos": 2
+  },
+  {
+   "t": 283.89,
+   "cpu": 48,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 284.41,
+   "cpu": 49,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 284.94,
+   "cpu": 41,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 285.46,
+   "cpu": 40,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 285.99,
+   "cpu": 46,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 286.51,
+   "cpu": 50,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 287.04,
+   "cpu": 47,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 287.57,
+   "cpu": 48,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 288.09,
+   "cpu": 46,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 288.62,
+   "cpu": 47,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 289.15,
+   "cpu": 45,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 289.66,
+   "cpu": 45,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 290.19,
+   "cpu": 49,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 290.72,
+   "cpu": 49,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 291.25,
+   "cpu": 40,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 291.76,
+   "cpu": 47,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 292.29,
+   "cpu": 49,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 292.81,
+   "cpu": 43,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 293.34,
+   "cpu": 42,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 293.86,
+   "cpu": 42,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 294.38,
+   "cpu": 41,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 294.91,
+   "cpu": 39,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 295.43,
+   "cpu": 45,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 295.95,
+   "cpu": 46,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 296.47,
+   "cpu": 53,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 297.0,
+   "cpu": 48,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 297.53,
+   "cpu": 47,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 298.05,
+   "cpu": 47,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 298.58,
+   "cpu": 50,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 299.1,
+   "cpu": 36,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 299.61,
+   "cpu": 35,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 300.14,
+   "cpu": 51,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 300.66,
+   "cpu": 42,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 301.18,
+   "cpu": 47,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 301.71,
+   "cpu": 48,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 302.23,
+   "cpu": 48,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 302.76,
+   "cpu": 43,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 303.28,
+   "cpu": 45,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 303.81,
+   "cpu": 49,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 304.34,
+   "cpu": 48,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 304.87,
+   "cpu": 48,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 305.39,
+   "cpu": 44,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 305.92,
+   "cpu": 41,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 306.44,
+   "cpu": 42,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 306.97,
+   "cpu": 43,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 307.49,
+   "cpu": 38,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 308.01,
+   "cpu": 37,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 308.53,
+   "cpu": 36,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 309.05,
+   "cpu": 46,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 309.57,
+   "cpu": 47,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 310.1,
+   "cpu": 44,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 310.62,
+   "cpu": 41,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 311.15,
+   "cpu": 42,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 311.67,
+   "cpu": 45,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 312.2,
+   "cpu": 36,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 312.72,
+   "cpu": 46,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 313.25,
+   "cpu": 48,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 313.77,
+   "cpu": 45,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 314.29,
+   "cpu": 45,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 314.82,
+   "cpu": 46,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 315.34,
+   "cpu": 47,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 315.87,
+   "cpu": 45,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 316.39,
+   "cpu": 44,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 316.92,
+   "cpu": 45,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 317.44,
+   "cpu": 47,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 317.97,
+   "cpu": 49,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 318.5,
+   "cpu": 47,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 319.03,
+   "cpu": 44,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 319.55,
+   "cpu": 46,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 320.08,
+   "cpu": 43,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 320.61,
+   "cpu": 42,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 321.13,
+   "cpu": 41,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 321.65,
+   "cpu": 38,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 322.17,
+   "cpu": 42,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 322.7,
+   "cpu": 45,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 323.22,
+   "cpu": 48,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 323.74,
+   "cpu": 45,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 324.27,
+   "cpu": 44,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 324.8,
+   "cpu": 46,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 325.33,
+   "cpu": 49,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 325.85,
+   "cpu": 48,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 326.38,
+   "cpu": 45,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 326.9,
+   "cpu": 43,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 327.43,
+   "cpu": 49,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 327.95,
+   "cpu": 45,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 328.48,
+   "cpu": 46,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 329.01,
+   "cpu": 46,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 329.54,
+   "cpu": 48,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 330.06,
+   "cpu": 52,
+   "memMB": 78,
+   "processos": 2
+  },
+  {
+   "t": 330.59,
+   "cpu": 39,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 331.11,
+   "cpu": 46,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 331.64,
+   "cpu": 44,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 332.16,
+   "cpu": 48,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 332.68,
+   "cpu": 33,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 333.2,
+   "cpu": 52,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 333.73,
+   "cpu": 40,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 334.26,
+   "cpu": 44,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 334.78,
+   "cpu": 46,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 335.31,
+   "cpu": 44,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 335.83,
+   "cpu": 45,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 336.36,
+   "cpu": 50,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 336.89,
+   "cpu": 48,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 337.41,
+   "cpu": 49,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 337.94,
+   "cpu": 47,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 338.47,
+   "cpu": 39,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 338.99,
+   "cpu": 43,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 339.52,
+   "cpu": 41,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 340.04,
+   "cpu": 46,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 340.57,
+   "cpu": 47,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 341.09,
+   "cpu": 41,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 341.62,
+   "cpu": 44,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 342.14,
+   "cpu": 46,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 342.67,
+   "cpu": 44,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 343.19,
+   "cpu": 46,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 343.72,
+   "cpu": 48,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 344.24,
+   "cpu": 46,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 344.76,
+   "cpu": 47,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 345.29,
+   "cpu": 48,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 345.81,
+   "cpu": 51,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 346.33,
+   "cpu": 51,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 346.86,
+   "cpu": 45,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 347.39,
+   "cpu": 44,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 347.91,
+   "cpu": 48,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 348.44,
+   "cpu": 46,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 348.97,
+   "cpu": 51,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 349.49,
+   "cpu": 48,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 350.02,
+   "cpu": 47,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 350.55,
+   "cpu": 47,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 351.08,
+   "cpu": 39,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 351.6,
+   "cpu": 33,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 352.12,
+   "cpu": 47,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 352.64,
+   "cpu": 47,
+   "memMB": 77,
+   "processos": 3
+  },
+  {
+   "t": 353.17,
+   "cpu": 42,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 353.69,
+   "cpu": 47,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 354.22,
+   "cpu": 50,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 354.74,
+   "cpu": 42,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 355.27,
+   "cpu": 45,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 355.8,
+   "cpu": 48,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 356.32,
+   "cpu": 51,
+   "memMB": 78,
+   "processos": 3
+  },
+  {
+   "t": 356.84,
+   "cpu": 45,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 357.37,
+   "cpu": 47,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 357.9,
+   "cpu": 49,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 358.42,
+   "cpu": 49,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 358.95,
+   "cpu": 48,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 359.48,
+   "cpu": 53,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 360.0,
+   "cpu": 48,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 360.53,
+   "cpu": 47,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 361.05,
+   "cpu": 42,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 361.58,
+   "cpu": 45,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 362.1,
+   "cpu": 52,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 362.63,
+   "cpu": 39,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 363.15,
+   "cpu": 33,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 363.67,
+   "cpu": 32,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 364.19,
+   "cpu": 46,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 364.72,
+   "cpu": 38,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 365.24,
+   "cpu": 46,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 365.76,
+   "cpu": 49,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 366.29,
+   "cpu": 50,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 366.82,
+   "cpu": 47,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 367.34,
+   "cpu": 46,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 367.87,
+   "cpu": 46,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 368.39,
+   "cpu": 50,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 368.92,
+   "cpu": 46,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 369.45,
+   "cpu": 49,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 369.98,
+   "cpu": 48,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 370.5,
+   "cpu": 51,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 371.03,
+   "cpu": 44,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 371.55,
+   "cpu": 45,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 372.07,
+   "cpu": 45,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 372.6,
+   "cpu": 44,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 373.12,
+   "cpu": 43,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 373.65,
+   "cpu": 44,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 374.17,
+   "cpu": 40,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 374.69,
+   "cpu": 44,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 375.22,
+   "cpu": 47,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 375.74,
+   "cpu": 44,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 376.27,
+   "cpu": 46,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 376.79,
+   "cpu": 48,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 377.32,
+   "cpu": 50,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 377.85,
+   "cpu": 44,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 378.38,
+   "cpu": 47,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 378.9,
+   "cpu": 46,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 379.43,
+   "cpu": 44,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 379.96,
+   "cpu": 48,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 380.48,
+   "cpu": 44,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 381.0,
+   "cpu": 45,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 381.53,
+   "cpu": 45,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 382.05,
+   "cpu": 44,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 382.58,
+   "cpu": 41,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 383.1,
+   "cpu": 45,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 383.63,
+   "cpu": 42,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 384.15,
+   "cpu": 42,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 384.67,
+   "cpu": 41,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 385.2,
+   "cpu": 45,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 385.72,
+   "cpu": 46,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 386.24,
+   "cpu": 51,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 386.77,
+   "cpu": 42,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 387.29,
+   "cpu": 33,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 387.81,
+   "cpu": 33,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 388.33,
+   "cpu": 32,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 388.85,
+   "cpu": 42,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 389.37,
+   "cpu": 42,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 389.9,
+   "cpu": 48,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 390.43,
+   "cpu": 48,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 390.95,
+   "cpu": 48,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 391.48,
+   "cpu": 50,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 392.01,
+   "cpu": 50,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 392.54,
+   "cpu": 48,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 393.07,
+   "cpu": 47,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 393.59,
+   "cpu": 40,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 394.11,
+   "cpu": 47,
+   "memMB": 77,
+   "processos": 2
+  },
+  {
+   "t": 394.63,
+   "cpu": 38,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 395.16,
+   "cpu": 57,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 395.68,
+   "cpu": 54,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 396.21,
+   "cpu": 63,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 396.74,
+   "cpu": 62,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 397.26,
+   "cpu": 57,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 397.82,
+   "cpu": 57,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 398.34,
+   "cpu": 57,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 398.88,
+   "cpu": 55,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 399.4,
+   "cpu": 56,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 399.93,
+   "cpu": 67,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 400.47,
+   "cpu": 62,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 401.0,
+   "cpu": 62,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 401.53,
+   "cpu": 64,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 402.06,
+   "cpu": 70,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 402.6,
+   "cpu": 66,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 403.13,
+   "cpu": 60,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 403.65,
+   "cpu": 60,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 404.18,
+   "cpu": 61,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 404.71,
+   "cpu": 65,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 405.24,
+   "cpu": 51,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 405.76,
+   "cpu": 35,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 406.28,
+   "cpu": 50,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 406.81,
+   "cpu": 60,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 407.34,
+   "cpu": 62,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 407.87,
+   "cpu": 54,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 408.39,
+   "cpu": 39,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 408.91,
+   "cpu": 48,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 409.44,
+   "cpu": 43,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 409.96,
+   "cpu": 46,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 410.49,
+   "cpu": 50,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 411.02,
+   "cpu": 60,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 411.54,
+   "cpu": 56,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 412.07,
+   "cpu": 43,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 412.59,
+   "cpu": 50,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 413.12,
+   "cpu": 60,
+   "memMB": 75,
+   "processos": 2
+  },
+  {
+   "t": 413.65,
+   "cpu": 61,
+   "memMB": 75,
+   "processos": 2
+  },
+  {
+   "t": 414.18,
+   "cpu": 62,
+   "memMB": 75,
+   "processos": 2
+  },
+  {
+   "t": 414.71,
+   "cpu": 58,
+   "memMB": 75,
+   "processos": 2
+  },
+  {
+   "t": 415.24,
+   "cpu": 65,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 415.77,
+   "cpu": 67,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 416.3,
+   "cpu": 69,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 416.83,
+   "cpu": 49,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 417.35,
+   "cpu": 37,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 417.87,
+   "cpu": 54,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 418.4,
+   "cpu": 49,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 418.94,
+   "cpu": 61,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 419.47,
+   "cpu": 64,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 420.0,
+   "cpu": 61,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 420.53,
+   "cpu": 47,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 421.06,
+   "cpu": 52,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 421.59,
+   "cpu": 63,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 422.12,
+   "cpu": 61,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 422.65,
+   "cpu": 62,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 423.18,
+   "cpu": 48,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 423.71,
+   "cpu": 60,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 424.24,
+   "cpu": 62,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 424.77,
+   "cpu": 61,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 425.3,
+   "cpu": 63,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 425.83,
+   "cpu": 58,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 426.36,
+   "cpu": 62,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 426.89,
+   "cpu": 58,
+   "memMB": 76,
+   "processos": 2
+  },
+  {
+   "t": 427.42,
+   "cpu": 65,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 427.95,
+   "cpu": 53,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 428.48,
+   "cpu": 63,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 429.0,
+   "cpu": 62,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 429.53,
+   "cpu": 60,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 430.06,
+   "cpu": 52,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 430.59,
+   "cpu": 53,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 431.11,
+   "cpu": 44,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 431.64,
+   "cpu": 45,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 432.16,
+   "cpu": 37,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 432.68,
+   "cpu": 47,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 433.21,
+   "cpu": 43,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 433.73,
+   "cpu": 44,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 434.26,
+   "cpu": 45,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 434.78,
+   "cpu": 44,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 435.32,
+   "cpu": 51,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 435.85,
+   "cpu": 55,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 436.37,
+   "cpu": 50,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 436.89,
+   "cpu": 58,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 437.42,
+   "cpu": 64,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 437.96,
+   "cpu": 60,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 438.49,
+   "cpu": 65,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 439.03,
+   "cpu": 57,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 439.55,
+   "cpu": 61,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 440.08,
+   "cpu": 63,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 440.62,
+   "cpu": 63,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 441.15,
+   "cpu": 45,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 441.67,
+   "cpu": 61,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 442.2,
+   "cpu": 66,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 442.73,
+   "cpu": 64,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 443.25,
+   "cpu": 59,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 443.77,
+   "cpu": 58,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 444.3,
+   "cpu": 60,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 444.83,
+   "cpu": 58,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 445.35,
+   "cpu": 54,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 445.88,
+   "cpu": 58,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 446.41,
+   "cpu": 62,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 446.93,
+   "cpu": 58,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 447.46,
+   "cpu": 56,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 447.98,
+   "cpu": 57,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 448.51,
+   "cpu": 53,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 449.03,
+   "cpu": 50,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 449.55,
+   "cpu": 52,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 450.08,
+   "cpu": 43,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 450.6,
+   "cpu": 63,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 451.13,
+   "cpu": 61,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 451.66,
+   "cpu": 62,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 452.19,
+   "cpu": 55,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 452.71,
+   "cpu": 62,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 453.24,
+   "cpu": 59,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 453.76,
+   "cpu": 62,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 454.29,
+   "cpu": 59,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 454.81,
+   "cpu": 45,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 455.36,
+   "cpu": 63,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 455.89,
+   "cpu": 58,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 456.42,
+   "cpu": 61,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 456.95,
+   "cpu": 51,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 457.48,
+   "cpu": 64,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 458.01,
+   "cpu": 61,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 458.53,
+   "cpu": 61,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 459.08,
+   "cpu": 57,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 459.63,
+   "cpu": 59,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 460.16,
+   "cpu": 58,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 460.69,
+   "cpu": 60,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 461.22,
+   "cpu": 62,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 461.74,
+   "cpu": 56,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 462.27,
+   "cpu": 60,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 462.8,
+   "cpu": 65,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 463.32,
+   "cpu": 60,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 463.86,
+   "cpu": 64,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 464.39,
+   "cpu": 56,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 464.92,
+   "cpu": 58,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 465.45,
+   "cpu": 65,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 465.99,
+   "cpu": 60,
+   "memMB": 75,
+   "processos": 3
+  },
+  {
+   "t": 466.52,
+   "cpu": 61,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 467.05,
+   "cpu": 56,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 467.58,
+   "cpu": 67,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 468.12,
+   "cpu": 54,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 468.64,
+   "cpu": 61,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 469.18,
+   "cpu": 56,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 469.71,
+   "cpu": 52,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 470.23,
+   "cpu": 61,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 470.76,
+   "cpu": 59,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 471.28,
+   "cpu": 58,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 471.81,
+   "cpu": 61,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 472.34,
+   "cpu": 59,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 472.87,
+   "cpu": 48,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 473.4,
+   "cpu": 60,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 473.93,
+   "cpu": 59,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 474.46,
+   "cpu": 63,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 474.98,
+   "cpu": 63,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 475.52,
+   "cpu": 62,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 476.05,
+   "cpu": 57,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 476.58,
+   "cpu": 61,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 477.12,
+   "cpu": 54,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 477.64,
+   "cpu": 56,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 478.17,
+   "cpu": 61,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 478.71,
+   "cpu": 59,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 479.24,
+   "cpu": 65,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 479.77,
+   "cpu": 50,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 480.3,
+   "cpu": 56,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 480.82,
+   "cpu": 55,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 481.35,
+   "cpu": 60,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 481.88,
+   "cpu": 56,
+   "memMB": 75,
+   "processos": 3
+  },
+  {
+   "t": 482.42,
+   "cpu": 55,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 482.95,
+   "cpu": 56,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 483.48,
+   "cpu": 62,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 484.01,
+   "cpu": 61,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 484.54,
+   "cpu": 65,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 485.08,
+   "cpu": 44,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 485.6,
+   "cpu": 60,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 486.13,
+   "cpu": 61,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 486.66,
+   "cpu": 60,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 487.18,
+   "cpu": 55,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 487.71,
+   "cpu": 61,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 488.24,
+   "cpu": 64,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 488.77,
+   "cpu": 63,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 489.3,
+   "cpu": 59,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 489.83,
+   "cpu": 58,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 490.36,
+   "cpu": 46,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 490.89,
+   "cpu": 58,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 491.42,
+   "cpu": 64,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 491.95,
+   "cpu": 53,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 492.48,
+   "cpu": 59,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 493.02,
+   "cpu": 60,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 493.54,
+   "cpu": 49,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 494.07,
+   "cpu": 56,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 494.61,
+   "cpu": 60,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 495.15,
+   "cpu": 59,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 495.67,
+   "cpu": 59,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 496.2,
+   "cpu": 54,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 496.73,
+   "cpu": 61,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 497.25,
+   "cpu": 57,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 497.78,
+   "cpu": 59,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 498.31,
+   "cpu": 60,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 498.83,
+   "cpu": 56,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 499.35,
+   "cpu": 56,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 499.87,
+   "cpu": 57,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 500.4,
+   "cpu": 61,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 500.93,
+   "cpu": 54,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 501.45,
+   "cpu": 55,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 501.98,
+   "cpu": 57,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 502.5,
+   "cpu": 62,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 503.03,
+   "cpu": 52,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 503.56,
+   "cpu": 55,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 504.08,
+   "cpu": 60,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 504.62,
+   "cpu": 63,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 505.15,
+   "cpu": 57,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 505.68,
+   "cpu": 56,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 506.21,
+   "cpu": 57,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 506.75,
+   "cpu": 67,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 507.27,
+   "cpu": 57,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 507.81,
+   "cpu": 54,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 508.34,
+   "cpu": 52,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 508.87,
+   "cpu": 55,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 509.4,
+   "cpu": 63,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 509.93,
+   "cpu": 62,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 510.47,
+   "cpu": 65,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 511.0,
+   "cpu": 59,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 511.53,
+   "cpu": 55,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 512.05,
+   "cpu": 57,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 512.58,
+   "cpu": 60,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 513.1,
+   "cpu": 40,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 513.62,
+   "cpu": 62,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 514.15,
+   "cpu": 59,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 514.68,
+   "cpu": 56,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 515.2,
+   "cpu": 53,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 515.74,
+   "cpu": 62,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 516.27,
+   "cpu": 63,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 516.8,
+   "cpu": 52,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 517.33,
+   "cpu": 57,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 517.87,
+   "cpu": 62,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 518.4,
+   "cpu": 60,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 518.92,
+   "cpu": 47,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 519.45,
+   "cpu": 59,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 519.99,
+   "cpu": 55,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 520.52,
+   "cpu": 66,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 521.05,
+   "cpu": 60,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 521.58,
+   "cpu": 61,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 522.11,
+   "cpu": 55,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 522.63,
+   "cpu": 58,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 523.16,
+   "cpu": 58,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 523.68,
+   "cpu": 47,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 524.21,
+   "cpu": 55,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 524.74,
+   "cpu": 63,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 525.27,
+   "cpu": 54,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 525.81,
+   "cpu": 64,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 526.34,
+   "cpu": 62,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 526.87,
+   "cpu": 60,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 527.4,
+   "cpu": 65,
+   "memMB": 75,
+   "processos": 3
+  },
+  {
+   "t": 527.94,
+   "cpu": 58,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 528.48,
+   "cpu": 64,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 529.01,
+   "cpu": 61,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 529.54,
+   "cpu": 66,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 530.08,
+   "cpu": 59,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 530.6,
+   "cpu": 63,
+   "memMB": 72,
+   "processos": 2
+  },
+  {
+   "t": 531.14,
+   "cpu": 47,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 531.67,
+   "cpu": 52,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 532.19,
+   "cpu": 58,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 532.73,
+   "cpu": 56,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 533.25,
+   "cpu": 56,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 533.77,
+   "cpu": 60,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 534.3,
+   "cpu": 61,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 534.83,
+   "cpu": 58,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 535.35,
+   "cpu": 59,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 535.88,
+   "cpu": 55,
+   "memMB": 74,
+   "processos": 3
+  },
+  {
+   "t": 536.41,
+   "cpu": 56,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 536.93,
+   "cpu": 54,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 537.46,
+   "cpu": 56,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 537.98,
+   "cpu": 54,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 538.51,
+   "cpu": 50,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 539.04,
+   "cpu": 58,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 539.57,
+   "cpu": 60,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 540.11,
+   "cpu": 56,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 540.63,
+   "cpu": 54,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 541.16,
+   "cpu": 56,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 541.69,
+   "cpu": 64,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 542.22,
+   "cpu": 60,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 542.76,
+   "cpu": 52,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 543.28,
+   "cpu": 60,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 543.81,
+   "cpu": 66,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 544.34,
+   "cpu": 63,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 544.88,
+   "cpu": 58,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 545.4,
+   "cpu": 64,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 545.94,
+   "cpu": 58,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 546.47,
+   "cpu": 61,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 547.0,
+   "cpu": 53,
+   "memMB": 74,
+   "processos": 2
+  },
+  {
+   "t": 547.54,
+   "cpu": 35,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 548.06,
+   "cpu": 56,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 548.59,
+   "cpu": 62,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 549.12,
+   "cpu": 48,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 549.65,
+   "cpu": 57,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 550.18,
+   "cpu": 65,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 550.71,
+   "cpu": 59,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 551.23,
+   "cpu": 57,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 551.76,
+   "cpu": 48,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 552.28,
+   "cpu": 58,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 552.81,
+   "cpu": 59,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 553.34,
+   "cpu": 60,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 553.87,
+   "cpu": 58,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 554.39,
+   "cpu": 60,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 554.94,
+   "cpu": 48,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 555.46,
+   "cpu": 51,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 555.99,
+   "cpu": 47,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 556.52,
+   "cpu": 61,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 557.06,
+   "cpu": 55,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 557.59,
+   "cpu": 66,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 558.12,
+   "cpu": 59,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 558.66,
+   "cpu": 63,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 559.19,
+   "cpu": 62,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 559.72,
+   "cpu": 65,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 560.25,
+   "cpu": 62,
+   "memMB": 75,
+   "processos": 3
+  },
+  {
+   "t": 560.78,
+   "cpu": 58,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 561.31,
+   "cpu": 57,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 561.83,
+   "cpu": 62,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 562.36,
+   "cpu": 56,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 562.89,
+   "cpu": 52,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 563.42,
+   "cpu": 65,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 563.94,
+   "cpu": 55,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 564.47,
+   "cpu": 61,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 564.99,
+   "cpu": 56,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 565.52,
+   "cpu": 49,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 566.06,
+   "cpu": 55,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 566.59,
+   "cpu": 57,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 567.12,
+   "cpu": 50,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 567.65,
+   "cpu": 58,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 568.17,
+   "cpu": 58,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 568.69,
+   "cpu": 52,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 569.22,
+   "cpu": 41,
+   "memMB": 73,
+   "processos": 2
+  },
+  {
+   "t": 569.74,
+   "cpu": 44,
+   "memMB": 73,
+   "processos": 2
+  }
+ ]
+}

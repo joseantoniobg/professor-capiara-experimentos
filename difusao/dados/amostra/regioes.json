@@ -1,0 +1,58 @@
+[
+ {
+  "nome": "óculos",
+  "caixa": [
+   200,
+   195,
+   110,
+   60
+  ],
+  "pesos": {
+   "capybara": 0.75,
+   "sunglasses": 1.0,
+   "beach": 0.05
+  }
+ },
+ {
+  "nome": "pelo",
+  "caixa": [
+   210,
+   70,
+   110,
+   60
+  ],
+  "pesos": {
+   "capybara": 1.0,
+   "sunglasses": 0.03,
+   "beach": 0.01
+  }
+ },
+ {
+  "nome": "areia",
+  "caixa": [
+   10,
+   400,
+   90,
+   80
+  ],
+  "pesos": {
+   "capybara": 1.0,
+   "sunglasses": 0.09,
+   "beach": 0.85
+  }
+ },
+ {
+  "nome": "mar",
+  "caixa": [
+   410,
+   125,
+   90,
+   45
+  ],
+  "pesos": {
+   "capybara": 1.0,
+   "sunglasses": 0.59,
+   "beach": 0.77
+  }
+ }
+]

@@ -1,0 +1,339 @@
+{
+ "comando": "uv run experimentos/medir.py",
+ "data": "2026-12-24",
+ "duracaoS": 10.46,
+ "saida": 0,
+ "maquina": {
+  "chip": "Apple M5 Pro",
+  "memoriaGB": 24,
+  "nucleos": 15
+ },
+ "linhas": [
+  {
+   "t": 2.32,
+   "texto": "carregando neuralmind/bert-base-portuguese-cased"
+  },
+  {
+   "t": 4.64,
+   "texto": "  108.923.136 parâmetros · 12 camadas · 12 cabeças"
+  },
+  {
+   "t": 4.64,
+   "texto": "carregando pierreguillou/gpt2-small-portuguese"
+  },
+  {
+   "t": 8.1,
+   "texto": "  124.439.808 parâmetros · 12 camadas · 12 cabeças"
+  },
+  {
+   "t": 8.1,
+   "texto": ""
+  },
+  {
+   "t": 8.1,
+   "texto": "atenção do \"ela\" · BERTimbau, camada 9, cabeça 3"
+  },
+  {
+   "t": 8.1,
+   "texto": "fim da frase   para onde o \"ela\" olha"
+  },
+  {
+   "t": 8.13,
+   "texto": "cansada        capivara 0.68  ponte 0.00"
+  },
+  {
+   "t": 8.14,
+   "texto": "assustada      capivara 0.64  ponte 0.00"
+  },
+  {
+   "t": 8.16,
+   "texto": "faminta        capivara 0.70  ponte 0.00"
+  },
+  {
+   "t": 8.17,
+   "texto": "medrosa        capivara 0.72  ponte 0.00"
+  },
+  {
+   "t": 8.19,
+   "texto": "estreita       capivara 0.13  ponte 0.34"
+  },
+  {
+   "t": 8.2,
+   "texto": "bamba          capivara 0.71  ponte 0.01"
+  },
+  {
+   "t": 8.21,
+   "texto": "podre          capivara 0.69  ponte 0.02"
+  },
+  {
+   "t": 8.23,
+   "texto": "alta           capivara 0.68  ponte 0.04"
+  },
+  {
+   "t": 8.24,
+   "texto": "comprida       capivara 0.55  ponte 0.08"
+  },
+  {
+   "t": 8.25,
+   "texto": "escorregadia   capivara 0.72  ponte 0.02"
+  },
+  {
+   "t": 8.27,
+   "texto": "quebrada       capivara 0.59  ponte 0.05"
+  },
+  {
+   "t": 8.28,
+   "texto": "velha          capivara 0.64  ponte 0.01"
+  },
+  {
+   "t": 8.47,
+   "texto": ""
+  },
+  {
+   "t": 8.47,
+   "texto": "as duas mangas, camada por camada"
+  },
+  {
+   "t": 8.47,
+   "texto": "trilhas, variância nas 3 direções: [0.409, 0.121, 0.094]"
+  },
+  {
+   "t": 8.47,
+   "texto": "trilha 0 [[0.02, -0.142, 0.004], [0.02, -0.142, 0.004], [-0.086, 0.011, 0.009], [-0.001, -0.03, -0.094]]"
+  },
+  {
+   "t": 8.47,
+   "texto": "trilha 4 [[0.005, -0.255, 0.06], [0.23, -0.24, 0.084], [-0.386, -0.01, 0.067], [-0.296, -0.122, -0.133]]"
+  },
+  {
+   "t": 8.47,
+   "texto": "trilha 8 [[-0.185, -0.252, 0.08], [0.593, -0.362, 0.128], [-0.645, 0.057, 0.067], [-0.657, -0.113, -0.124]]"
+  },
+  {
+   "t": 8.47,
+   "texto": "manga, cosseno entre as duas por camada: [1.0, 0.977, 0.967, 0.952, 0.912, 0.881, 0.864, 0.8, 0.759, 0.78, 0.843, 0.887, 0.74]"
+  },
+  {
+   "t": 8.47,
+   "texto": "mapa 0 [('manga', 'manga-f', -0.381, -0.044), ('manga', 'manga-r', -0.381, -0.044), ('banana', 'fruta', -0.069, 0.031), ('goiaba', 'fruta', -0.297, -0.061), ('laranja', 'fruta', 0.488, 0.196), ('abacaxi', 'fruta', -0.111, 0.095), ('caju', 'fruta', -0.233, 0.14), ('gola', 'roupa', -0.312, -0.054), ('bolso', 'roupa', -0.19, -0.146), ('barra', 'roupa', 0.75, 1.0), ('botão', 'roupa', 0.979, -0.955), ('punho', 'roupa', -0.244, -0.159)]"
+  },
+  {
+   "t": 8.47,
+   "texto": "mapa 8 [('manga', 'manga-f', -0.185, -0.252), ('manga', 'manga-r', 0.593, -0.362), ('banana', 'fruta', -0.645, 0.057), ('goiaba', 'fruta', -0.657, -0.113), ('laranja', 'fruta', -0.7, 0.174), ('abacaxi', 'fruta', -0.674, -0.063), ('caju', 'fruta', -0.678, 0.024), ('gola', 'roupa', 0.57, -0.166), ('bolso', 'roupa', 0.768, -0.075), ('barra', 'roupa', 0.542, -0.065), ('botão', 'roupa', 0.504, 1.0), ('punho', 'roupa', 0.564, -0.16)]"
+  },
+  {
+   "t": 9.86,
+   "texto": ""
+  },
+  {
+   "t": 9.86,
+   "texto": "GPT-2 pequeno: vizinhos, apostas e continuações"
+  },
+  {
+   "t": 9.86,
+   "texto": "banana -> ['bananas', 'Matara', 'frau', 'mandioca', 'cléri', 'Canadi']"
+  },
+  {
+   "t": 9.86,
+   "texto": "manga -> ['mangas', 'cléri', 'Cyrtandra', 'australia', 'camise', 'berbe']"
+  },
+  {
+   "t": 9.86,
+   "texto": "camisa -> ['camisas', 'camiseta', 'camis', 'jaqueta', 'marí', 'Atiba']"
+  },
+  {
+   "t": 9.86,
+   "texto": "Recife -> ['Pernambuco', 'Olinda', 'pernambucana', 'Caruaru', 'Guararapes', 'Maceió']"
+  },
+  {
+   "t": 9.86,
+   "texto": "ponte -> ['pontes', 'Ponte', 'viaduto', 'Atiba', 'passarela', 'frau']"
+  },
+  {
+   "t": 9.86,
+   "texto": "cachorro -> ['cachorros', 'cães', 'gato', 'síla', 'Atiba', 'pênal']"
+  },
+  {
+   "t": 9.86,
+   "texto": "segunda -> ['terceira', 'primeira', 'quarta', 'última', 'sétima', 'sexta']"
+  },
+  {
+   "t": 9.86,
+   "texto": "azul -> ['azuis', 'vermelho', 'amarelo', 'verde', 'vermelha', 'violeta']"
+  },
+  {
+   "t": 9.86,
+   "texto": "médico -> ['médicos', 'médica', 'médicas', 'Médico', 'farmacêutico', 'cirurgião']"
+  },
+  {
+   "t": 9.86,
+   "texto": "A capivara não atravessou a ponte porque ela estava muito -> [(' longe', 0.145), (' próxima', 0.101), (' danificada', 0.083), (' distante', 0.056), (' perto', 0.045), (' doente', 0.043)]"
+  },
+  {
+   "t": 9.86,
+   "texto": "O Pão de Açúcar fica na cidade do -> [(' Rio', 0.708), (' Porto', 0.085), (' Recife', 0.043), (' Funchal', 0.028), (' interior', 0.008), (' mesmo', 0.007)]"
+  },
+  {
+   "t": 9.86,
+   "texto": "O Pão de Açúcar fica no -> [(' topo', 0.074), (' bairro', 0.06), (' centro', 0.049), (' mesmo', 0.047), (' município', 0.044), (' meio', 0.037)]"
+  },
+  {
+   "t": 9.86,
+   "texto": "A capital do Brasil é -> [(' a', 0.28), (' o', 0.21), (' Brasília', 0.071), (' São', 0.062), (' Porto', 0.028), (' Recife', 0.012)]"
+  },
+  {
+   "t": 9.86,
+   "texto": "'A capivara é uma espécie de ave da família das saurópodes, que é encontrada'"
+  },
+  {
+   "t": 9.86,
+   "texto": "'O Pão de Açúcar fica na cidade de São Paulo, no estado de São Paulo.\\n\\n'"
+  },
+  {
+   "t": 9.86,
+   "texto": "'Era uma vez que o \"single\" \"I\\'m a Slave 4 U\"'"
+  },
+  {
+   "t": 9.86,
+   "texto": "'O Brasil é um país de língua portuguesa, com cerca de 1,5 milhão de falantes.'"
+  },
+  {
+   "t": 9.86,
+   "texto": "'Hoje o dia está marcado por uma grande festa, que atrai milhares de pessoas.\\n\\n'"
+  },
+  {
+   "t": 9.86,
+   "texto": "'Bom dia, tudo o que eu queria era fazer um filme. Eu queria fazer um filme'"
+  },
+  {
+   "t": 9.86,
+   "texto": "{'A capivara não atravessou a ponte porque ela estava muito cansada.': ['A', ' cap', 'iv', 'ara', ' não', ' atravessou', ' a', ' ponte', ' porque', ' ela', ' estava', ' muito', ' can', 'sada', '.'], 'capivara': ['cap', 'iv', 'ara'], ' capivara': [' cap', 'iv', 'ara'], 'Professor Capiara': ['Professor', ' Cap', 'iara'], 'O Pão de Açúcar fica na cidade do': ['O', ' Pão', ' de', ' Açúcar', ' fica', ' na', ' cidade', ' do'], 'inconstitucionalissimamente': ['inc', 'ons', 'titucional', 'iss', 'imamente']}"
+  },
+  {
+   "t": 9.87,
+   "texto": "gravado videos/transformer/dados/medidas.json"
+  }
+ ],
+ "amostras": [
+  {
+   "t": 0.0,
+   "cpu": 0,
+   "memMB": 5,
+   "processos": 1
+  },
+  {
+   "t": 0.52,
+   "cpu": 52,
+   "memMB": 193,
+   "processos": 2
+  },
+  {
+   "t": 1.04,
+   "cpu": 67,
+   "memMB": 299,
+   "processos": 2
+  },
+  {
+   "t": 1.55,
+   "cpu": 74,
+   "memMB": 367,
+   "processos": 2
+  },
+  {
+   "t": 2.07,
+   "cpu": 75,
+   "memMB": 375,
+   "processos": 2
+  },
+  {
+   "t": 2.59,
+   "cpu": 48,
+   "memMB": 416,
+   "processos": 2
+  },
+  {
+   "t": 3.12,
+   "cpu": 11,
+   "memMB": 427,
+   "processos": 2
+  },
+  {
+   "t": 3.66,
+   "cpu": 67,
+   "memMB": 708,
+   "processos": 2
+  },
+  {
+   "t": 4.18,
+   "cpu": 94,
+   "memMB": 874,
+   "processos": 2
+  },
+  {
+   "t": 4.69,
+   "cpu": 63,
+   "memMB": 1170,
+   "processos": 2
+  },
+  {
+   "t": 5.21,
+   "cpu": 19,
+   "memMB": 1170,
+   "processos": 2
+  },
+  {
+   "t": 5.76,
+   "cpu": 10,
+   "memMB": 1194,
+   "processos": 2
+  },
+  {
+   "t": 6.29,
+   "cpu": 84,
+   "memMB": 1349,
+   "processos": 2
+  },
+  {
+   "t": 6.81,
+   "cpu": 98,
+   "memMB": 1472,
+   "processos": 2
+  },
+  {
+   "t": 7.33,
+   "cpu": 99,
+   "memMB": 1472,
+   "processos": 2
+  },
+  {
+   "t": 7.86,
+   "cpu": 65,
+   "memMB": 1619,
+   "processos": 2
+  },
+  {
+   "t": 8.38,
+   "cpu": 96,
+   "memMB": 2573,
+   "processos": 2
+  },
+  {
+   "t": 8.9,
+   "cpu": 111,
+   "memMB": 2582,
+   "processos": 2
+  },
+  {
+   "t": 9.42,
+   "cpu": 118,
+   "memMB": 2583,
+   "processos": 2
+  },
+  {
+   "t": 9.94,
+   "cpu": 130,
+   "memMB": 2583,
+   "processos": 2
+  }
+ ]
+}
