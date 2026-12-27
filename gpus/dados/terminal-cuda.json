@@ -1,0 +1,249 @@
+{
+ "comando": "uv run experimentos/medir_cuda.py",
+ "data": "2026-12-26",
+ "duracaoS": 8.63,
+ "saida": 0,
+ "maquina": {
+  "chip": "NVIDIA GeForce RTX 5080",
+  "memoriaGB": 16,
+  "nucleos": 32
+ },
+ "linhas": [
+  {
+   "t": 1.14,
+   "texto": "NVIDIA GeForce RTX 5080: 84 blocos de 128 núcleos"
+  },
+  {
+   "t": 1.14,
+   "texto": "1. desenho de 1920 x 1080 pontos"
+  },
+  {
+   "t": 1.96,
+   "texto": "  um núcleo do processador: 0,11 s"
+  },
+  {
+   "t": 1.96,
+   "texto": "  processador inteiro: 6,07 ms"
+  },
+  {
+   "t": 1.96,
+   "texto": "  placa: 0,19 ms"
+  },
+  {
+   "t": 1.96,
+   "texto": "2. fila: 1000 contas por tarefa"
+  },
+  {
+   "t": 2.01,
+   "texto": "         1 tarefas: um núcleo 0,00 ms · todos 0,01 ms · placa 0,03 ms"
+  },
+  {
+   "t": 2.01,
+   "texto": "        10 tarefas: um núcleo 0,01 ms · todos 0,01 ms · placa 0,02 ms"
+  },
+  {
+   "t": 2.01,
+   "texto": "       100 tarefas: um núcleo 0,01 ms · todos 0,01 ms · placa 0,02 ms"
+  },
+  {
+   "t": 2.01,
+   "texto": "      1000 tarefas: um núcleo 0,03 ms · todos 0,01 ms · placa 0,03 ms"
+  },
+  {
+   "t": 2.01,
+   "texto": "     10000 tarefas: um núcleo 0,23 ms · todos 0,02 ms · placa 0,02 ms"
+  },
+  {
+   "t": 2.03,
+   "texto": "    100000 tarefas: um núcleo 2,20 ms · todos 0,16 ms · placa 0,04 ms"
+  },
+  {
+   "t": 2.1,
+   "texto": "   1000000 tarefas: um núcleo 19,76 ms · todos 1,55 ms · placa 0,06 ms"
+  },
+  {
+   "t": 2.66,
+   "texto": "  10000000 tarefas: um núcleo 0,21 s · todos 18,80 ms · placa 0,48 ms"
+  },
+  {
+   "t": 2.66,
+   "texto": "3. grupos de 32: juntos e misturados"
+  },
+  {
+   "t": 2.78,
+   "texto": "  juntos: 0,67 ms"
+  },
+  {
+   "t": 2.78,
+   "texto": "  misturados: 5,13 ms"
+  },
+  {
+   "t": 2.78,
+   "texto": "4. fome de memória"
+  },
+  {
+   "t": 2.82,
+   "texto": "    1 por número: 0,2 trilhões por segundo"
+  },
+  {
+   "t": 2.83,
+   "texto": "    2 por número: 0,4 trilhões por segundo"
+  },
+  {
+   "t": 2.85,
+   "texto": "    4 por número: 0,8 trilhões por segundo"
+  },
+  {
+   "t": 2.87,
+   "texto": "    8 por número: 1,6 trilhões por segundo"
+  },
+  {
+   "t": 2.88,
+   "texto": "   16 por número: 3,2 trilhões por segundo"
+  },
+  {
+   "t": 2.9,
+   "texto": "   32 por número: 6,4 trilhões por segundo"
+  },
+  {
+   "t": 2.92,
+   "texto": "   64 por número: 12,6 trilhões por segundo"
+  },
+  {
+   "t": 2.93,
+   "texto": "  128 por número: 25,2 trilhões por segundo"
+  },
+  {
+   "t": 2.95,
+   "texto": "  256 por número: 40,8 trilhões por segundo"
+  },
+  {
+   "t": 2.99,
+   "texto": "  512 por número: 47,7 trilhões por segundo"
+  },
+  {
+   "t": 4.33,
+   "texto": "  memória da placa 771 GB/s · RAM 42 GB/s · caminho até a placa 36 GB/s"
+  },
+  {
+   "t": 4.34,
+   "texto": "5. multiplicar tabelas de 8192 x 8192"
+  },
+  {
+   "t": 8.23,
+   "texto": "  processador: 0,84 s"
+  },
+  {
+   "t": 8.23,
+   "texto": "  placa: 26,29 ms"
+  },
+  {
+   "t": 8.23,
+   "texto": "salvo em dados/medidas-cuda.json"
+  }
+ ],
+ "amostras": [
+  {
+   "t": 0.0,
+   "cpu": 0,
+   "memMB": 9,
+   "processos": 1
+  },
+  {
+   "t": 0.51,
+   "cpu": 615,
+   "memMB": 245,
+   "processos": 3
+  },
+  {
+   "t": 1.01,
+   "cpu": 286,
+   "memMB": 249,
+   "processos": 1
+  },
+  {
+   "t": 1.51,
+   "cpu": 221,
+   "memMB": 387,
+   "processos": 1
+  },
+  {
+   "t": 2.02,
+   "cpu": 649,
+   "memMB": 410,
+   "processos": 1
+  },
+  {
+   "t": 2.53,
+   "cpu": 577,
+   "memMB": 456,
+   "processos": 1
+  },
+  {
+   "t": 3.03,
+   "cpu": 576,
+   "memMB": 541,
+   "processos": 1
+  },
+  {
+   "t": 3.53,
+   "cpu": 509,
+   "memMB": 2062,
+   "processos": 1
+  },
+  {
+   "t": 4.03,
+   "cpu": 573,
+   "memMB": 2282,
+   "processos": 1
+  },
+  {
+   "t": 4.54,
+   "cpu": 708,
+   "memMB": 2826,
+   "processos": 1
+  },
+  {
+   "t": 5.05,
+   "cpu": 789,
+   "memMB": 3228,
+   "processos": 1
+  },
+  {
+   "t": 5.56,
+   "cpu": 1006,
+   "memMB": 3228,
+   "processos": 1
+  },
+  {
+   "t": 6.07,
+   "cpu": 1191,
+   "memMB": 3228,
+   "processos": 1
+  },
+  {
+   "t": 6.58,
+   "cpu": 1349,
+   "memMB": 3228,
+   "processos": 1
+  },
+  {
+   "t": 7.1,
+   "cpu": 1480,
+   "memMB": 3228,
+   "processos": 1
+  },
+  {
+   "t": 7.61,
+   "cpu": 1596,
+   "memMB": 3228,
+   "processos": 1
+  },
+  {
+   "t": 8.12,
+   "cpu": 1698,
+   "memMB": 3228,
+   "processos": 1
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+  "placa": "NVIDIA GeForce RTX 5080",
+  "blocos": 84,
+  "fiosDoProcessador": 32,
+  "desenho": {
+    "largura": 1920,
+    "altura": 1080,
+    "voltas": 2000,
+    "umNucleoS": 0.11333900699992228,
+    "todosS": 0.006074906999970153,
+    "placaS": 0.00018751099992186937,
+    "pontosIguais": 0.9536062885802469,
+    "linhasDeUmNucleoNoTempoDaPlaca": 1.7867800793045399,
+    "voltasPorPonto": 46.38691329956055
+  },
+  "fila": {
+    "contasPorTarefa": 1000,
+    "medidas": [
+      {
+        "tarefas": 1,
+        "umNucleoS": 4.555999794320087e-06,
+        "todosS": 7.56899999032612e-06,
+        "placaS": 2.6382999976704014e-05
+      },
+      {
+        "tarefas": 10,
+        "umNucleoS": 6.73799991091073e-06,
+        "todosS": 8.020999985092203e-06,
+        "placaS": 2.265700004500104e-05
+      },
+      {
+        "tarefas": 100,
+        "umNucleoS": 6.557000006068847e-06,
+        "todosS": 6.817999974373379e-06,
+        "placaS": 2.343500000279164e-05
+      },
+      {
+        "tarefas": 1000,
+        "umNucleoS": 2.635100008774316e-05,
+        "todosS": 7.870999979786575e-06,
+        "placaS": 2.5454000024183188e-05
+      },
+      {
+        "tarefas": 10000,
+        "umNucleoS": 0.00023369700011244277,
+        "todosS": 2.355900005568401e-05,
+        "placaS": 2.426500009278243e-05
+      },
+      {
+        "tarefas": 100000,
+        "umNucleoS": 0.0022005949999766017,
+        "todosS": 0.00015671400001338043,
+        "placaS": 3.699200010487402e-05
+      },
+      {
+        "tarefas": 1000000,
+        "umNucleoS": 0.019763987000033012,
+        "todosS": 0.0015517750000526576,
+        "placaS": 6.25779998699727e-05
+      },
+      {
+        "tarefas": 10000000,
+        "umNucleoS": 0.20809062100011033,
+        "todosS": 0.018804312999918693,
+        "placaS": 0.000483842999983608
+      }
+    ]
+  },
+  "juntos": {
+    "tarefas": 4194304,
+    "oficios": 8,
+    "juntosS": 0.0006719639998209459,
+    "misturadosS": 0.0051281529999869235,
+    "vezes": 7.631588896657248
+  },
+  "fome": {
+    "medidas": [
+      {
+        "contasPorNumero": 1,
+        "trilhoesPorSegundo": 0.19745814020243807,
+        "memoriaGBs": 789.8325608097523
+      },
+      {
+        "contasPorNumero": 2,
+        "trilhoesPorSegundo": 0.3957403908578901,
+        "memoriaGBs": 791.4807817157802
+      },
+      {
+        "contasPorNumero": 4,
+        "trilhoesPorSegundo": 0.785369469512833,
+        "memoriaGBs": 785.369469512833
+      },
+      {
+        "contasPorNumero": 8,
+        "trilhoesPorSegundo": 1.5973083554733716,
+        "memoriaGBs": 798.6541777366858
+      },
+      {
+        "contasPorNumero": 16,
+        "trilhoesPorSegundo": 3.159540576256146,
+        "memoriaGBs": 789.8851440640365
+      },
+      {
+        "contasPorNumero": 32,
+        "trilhoesPorSegundo": 6.352437695954357,
+        "memoriaGBs": 794.0547119942946
+      },
+      {
+        "contasPorNumero": 64,
+        "trilhoesPorSegundo": 12.647247461226844,
+        "memoriaGBs": 790.4529663266777
+      },
+      {
+        "contasPorNumero": 128,
+        "trilhoesPorSegundo": 25.208165841040955,
+        "memoriaGBs": 787.75518253253
+      },
+      {
+        "contasPorNumero": 256,
+        "trilhoesPorSegundo": 40.823192845754434,
+        "memoriaGBs": 637.862388214913
+      },
+      {
+        "contasPorNumero": 512,
+        "trilhoesPorSegundo": 47.728056863257784,
+        "memoriaGBs": 372.8754442442014
+      }
+    ],
+    "memoriaDaPlacaGBs": 771.2640270876403,
+    "caminhoAtePlacaGBs": 35.81312553857022,
+    "memoriaRamGBs": 41.87725780751333
+  },
+  "matriz": {
+    "lado": 8192,
+    "contas": 1099511627776,
+    "processadorS": 0.8427435490000335,
+    "placaS": 0.026285734999873966,
+    "vezes": 32.06087062066456,
+    "trilhoesPorSegundoPlaca": 41.829213745831034,
+    "trilhoesPorSegundoProcessador": 1.3046811560653742
+  },
+  "medidoEm": "2026-12-26"
+}

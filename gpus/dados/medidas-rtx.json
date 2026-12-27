@@ -1,0 +1,142 @@
+{
+  "modelo": "Qwen/Qwen3-4B-AWQ",
+  "programa": "vLLM",
+  "bits": 4,
+  "oQueFoiMedido": "só a placa de vídeo (contador de energia da Nvidia)",
+  "placa": "NVIDIA GeForce RTX 5080",
+  "limiteW": 400.0,
+  "paradoW": 18.1,
+  "umaPorVez": {
+    "respostas": 143,
+    "pecasPorResposta": 242,
+    "segundosMedidos": 150.7,
+    "placaW": 232.3,
+    "placaWAmostrada": 231.4,
+    "placaWMaxima": 238.1,
+    "pecasPorSegundo": 229.9,
+    "respostasPorSegundo": 0.95,
+    "joulesPorPeca": 1.0104,
+    "whPorResposta": 0.06802,
+    "whPorRespostaSoDoModelo": 0.06273,
+    "segundosPorResposta": 1.05
+  },
+  "juntas": {
+    "respostas": 1053,
+    "pecasPorResposta": 241,
+    "segundosMedidos": 53.2,
+    "placaW": 294.0,
+    "placaWAmostrada": 293.6,
+    "placaWMaxima": 300.7,
+    "pecasPorSegundo": 4767.0,
+    "respostasPorSegundo": 19.78,
+    "joulesPorPeca": 0.0617,
+    "whPorResposta": 0.00413,
+    "whPorRespostaSoDoModelo": 0.00387,
+    "aoMesmoTempo": 32
+  },
+  "cortadasNoTeto": {
+    "umaPorVez": 36,
+    "juntas": 263
+  },
+  "exemplos": [
+    {
+      "pergunta": "Explique em um parágrafo o que é um data center.",
+      "pecas": 147,
+      "texto": "Um data center é um centro de computação que agrupa servidores, armazenamento e dispositivos de rede em um ambiente controlado, com o objetivo de processar, armazenar e distribuir grandes volumes de dados. Esses centros são essenciais para a operação de serviços da internet, aplicações em nuvem, comunicações e outros sistemas críticos, sendo geralmente localizados em locais com infraestrutura elétrica confiável, climatização adequada e segurança elevada. Eles desempenham um papel central na digitalização moderna, garantindo a disponibilidade, a escalabilidade e a eficiência dos serviços informacionais.",
+      "fim": "stop"
+    },
+    {
+      "pergunta": "Por que o céu é azul? Responda em um parágrafo.",
+      "pecas": 211,
+      "texto": "O céu parece azul devido à way que a luz solar interage com a atmosfera terrestre. A luz solar é composta por diferentes comprimentos de onda, cada um correspondendo a uma cor diferente. Quando a luz solar entra na atmosfera, as molécululas de gases, como o nitrogênio e o oxigênio, dispersam as ondas de luz com comprimentos de onda mais curtos, como o azul e o violeta. No entanto, o olho humano é mais sensível ao azul que ao violeta, e a luz violeta é menos intensa, então percebemos o céu como azul. Além disso, a luz azul é preferencialmente dispersa, enquanto as cores mais claras, como a amarela e a vermelha, passam mais facilmente através da atmosfera, o que confirma que o céu é azul devido a essa dispersão da luz.",
+      "fim": "stop"
+    },
+    {
+      "pergunta": "Escreva uma receita simples de pão de queijo.",
+      "pecas": 400,
+      "texto": "Claro! Aqui está uma **receita simples de pão de queijo** que é fácil de preparar e muito saborosa. É ideal para dias de chuvosa ou quando você quer algo rápido e delicioso.\n\n---\n\n## 🥐 **Receita de Pão de Queijo Simples**\n\n### **Ingredientes** (para 12-15 pedaços):\n- 200g de queijo parmesão ralado\n- 150g de farinha de trigo\n- 1 colher (sopa) de sal\n- 1 colher (sopa) de fermento biológico (ou 1/2 colher de pó de fermento em pó)\n- 150ml de leite (pode ser de vaca, de soja ou de ovo)\n- 1 ovo (opcional, para dar mais textura)\n- 1 colher (sopa) de azeite de oliva (opcional)\n\n---\n\n### **Passo a Passo:**\n\n1. **Preparar a mistura**:\n   - Em uma tigela, misture o queijo parmesão, a farinha de trigo, o sal e o fermento biológico.\n   - Adicione o leite e o ovo (se usar) e misture até formar uma massa homogênea, mas não muito pastosa.\n\n2. **Dividir a massa**:\n   - Coloque a massa em uma tigela grande e cubra com um papel filme. Deixe repousar em um local quente e seco por 1 hora (ou até dobrar de volume, se usar fermento em pó).\n\n3. **Formar os pedaços**:\n   - Com as mãos, forme bolinhas com a massa (cada pedaço deve",
+      "fim": "length"
+    },
+    {
+      "pergunta": "Explique em um parágrafo como funciona uma usina hidrelétrica.",
+      "pecas": 146,
+      "texto": "Uma usina hidrelétrica converte a energia cinética da água em eletricidade utilizando turbinas e geradores. A água é armazenada em um reservatório, geralmente associado a uma barragem, e quando liberada, flui por tubulações até as turbinas, que giram em resposta à força da corrente. Essa rotação aciona geradores que transformam a energia mecânica em energia elétrica, que é depois enviada para a rede elétrica. A produção de energia depende da altitude da água, do volume acumulado e da vazão do rio, sendo uma fonte renovável e sustentável.",
+      "fim": "stop"
+    },
+    {
+      "pergunta": "Dê três dicas para economizar energia em casa.",
+      "pecas": 203,
+      "texto": "Claro! Aqui estão três dicas práticas para economizar energia em casa:\n\n1. **Desligar aparelhos quando não estiverem em uso** – Por exemplo, deixar o televisor ou o computador ligado em standby consome energia inutilmente. Desligue-os ou use o modo de economia de energia quando não estiverem sendo usados.\n\n2. **Usar lâmpadas LED** – As lâmpadas LED consomem até 90% menos energia que as lâmpadas tradicionais e duram muito mais tempo. Substitua as lâmpadas antigas por LEDs para reduzir o consumo de energia.\n\n3. **Aproveitar a iluminação natural** – Aproveite a luz do dia durante o dia para reduzir a necessidade de usar lâmpadas artificialmente. Isso não só economiza energia, mas também melhora o ambiente interior.",
+      "fim": "stop"
+    },
+    {
+      "pergunta": "Conte em um parágrafo a história do Brasil colônia.",
+      "pecas": 277,
+      "texto": "O Brasil colônia foi um período de mais de três séculos, entre o início do contato europeu em 1500 e a Independência em 1822, marcado pela colonização portuguesa e pela formação de uma sociedade estratificada e desigual. Durante esse tempo, o país foi integrado ao império português, com a metrópole em Portugal exercendo controle sobre as economias, a política e a cultura do Brasil. A economia do Brasil colônia foi predominantemente baseada na extração de recursos naturais, como o açúcar, o café, o ouro e a prata, que foram exportados para a Europa. A colonização trouxe mudanças profundas na vida dos indígenas, que sofreram genocídio, escravização e deslocamento, enquanto os europeus e os escravizados negros estabeleceram uma hierarquia social rígida. A religião católica foi imposta como instituição dominante, e a cultura portuguesa se expandiu, mas a colonização também gerou conflitos, resistências e a formação de uma identidade nacional que culminou na independência do Brasil em 1822.",
+      "fim": "stop"
+    },
+    {
+      "pergunta": "O que é uma capivara e onde ela vive?",
+      "pecas": 400,
+      "texto": "A **capivara** (ou **capybara**) é o maior mamífero do mundo em termos de peso corporal, com um peso médio de cerca de **120 kg**. Ela pertence à família **Caviidae** e é nativa da **América do Sul**.\n\n### Características principais da capivara:\n- **Tamanho**: Pode chegar a mais de **1,2 metros de comprimento** e **60 cm de altura**.\n- **Pelagem**: Densa e rósea, com pelos curtos e duros.\n- **Olfato**: Excelente olfato, usado para localizar alimentos e detectar predadores.\n- **Habitat**: Prefere ambientes **terrestres** e **aquáticos**, como rios, lagos, praias e áreas com vegetação densa.\n- **Comportamento**: É um animal social, vive em grupos chamados **hordas**, e é notavelmente **tranquila** e **pazível**.\n\n### Onde vive:\nA capivara é endêmica da **América do Sul**, e vive principalmente em:\n- **Brasil** (mais comum no Nordeste e Sudeste),\n- **Paraguai**,\n- **Argentina**,\n- **Uruguai**,\n- **Venezuela**,\n- **Colômbia** e outros países da ** América do Sul**.\n\nElas são **adaptadas a climas quentes e úmidos**, e frequentemente se encontam em **rios, lagos, praias e áreas costeiras**. Também se adaptam bem a **ambientes urbanos** e **agricultáveis**, embora sejam mais comuns em **áreas naturais**.\n\n### Dieta:\nA capivara é **",
+      "fim": "length"
+    },
+    {
+      "pergunta": "Explique em um parágrafo o que é inteligência artificial.",
+      "pecas": 151,
+      "texto": "A inteligência artificial (IA) é a capacidade de um sistema ou máquina de simular inteligência humana, como a percepção, o raciocínio, a aprendizagem e a tomada de decisões. Ela envolve o desenvolvimento de algoritmos e modelos computacionais que permitem a automação de tarefas complexas, a análise de grandes volumes de dados e a resolução de problemas de forma eficiente. A IA é aplicada em diversos campos, incluindo medicina, finanças, automação, entretenimento e segurança, visando melhorar a eficiência, a precisão e a capacidade de resposta a situações dinâmicas.",
+      "fim": "stop"
+    }
+  ],
+  "exemplosJuntas": [
+    {
+      "pergunta": "Explique em um parágrafo o que é um data center.",
+      "pecas": 144,
+      "texto": "Um data center é um centro de computação que housing e opera equipamentos de computação, armazenamento e rede em um ambiente controlado, geralmente para fins de processamento de dados, armazenamento de informações e fornecimento de serviços de internet. Esses centros são essenciais para a infraestrutura digital moderna, oferecendo serviços como hospedagem de websites, armazenamento de dados, processamento de transações e suporte a aplicações críticas, como cloud computing e inteligência artificial. Eles são projetados para garantir alta disponibilidade, segurança, eficiência energética e conformidade com padrões de proteção de dados.",
+      "fim": "stop"
+    },
+    {
+      "pergunta": "Por que o céu é azul? Responda em um parágrafo.",
+      "pecas": 153,
+      "texto": "O céu parece azul devido à dispersão da luz solar por partículas e moléculas de nitrogênio e oxigênio na atmosfera terrestre. Quando a luz solar entra na atmosfera, ela é composta por diferentes comprimentos de onda, cada um correspondendo a uma cor diferente. A luz azul tem um comprimento de onda mais curto e é mais facilmente dispersa por essas partículas, o que faz com que a luz azul seja a predominante que chega aos nossos olhos. Isso é conhecido como efeito Rayleigh, e é a principal razão pelo qual o céu aparece azul durante o dia.",
+      "fim": "stop"
+    },
+    {
+      "pergunta": "Escreva uma receita simples de pão de queijo.",
+      "pecas": 400,
+      "texto": "Claro! Aqui está uma **receita simples de pão de queijo** que é fácil de preparar e deliciosa:\n\n---\n\n### 🥛 **Receita de Pão de Queijo Simples**\n\n**Porção:** 12 unidades (aproximadamente 150g cada)\n\n---\n\n### 🧾 **Ingredientes:**\n\n- 200g de queijo branco (como queijo parmesão, queijo gorgonzola ou queijo de grana)\n- 150g de farinha de trigo\n- 1 ovo\n- 1 colher (sopa) de fermento em pó (opcional, para dar mais sabor)\n- 1 colher (sopa) de açafrão (opcional, para colorir)\n- 1/2 colher (sopa) de sal\n- 1/2 colher (sopa) de açúcar (opcional, para dar sabor mais doce)\n- 1/2 colher (sopa) de óleo de girassol (opcional, para dar mais sabor)\n\n---\n\n### 🧱 **Passo a passo:**\n\n1. **Preparar a mistura:**\n   - Em uma tigela, coloque a farinha de trigo, o sal, o açúcar (se usar), o fermento em pó (se usar) e o açafrão (se usar).\n   - Misture bem.\n\n2. **Adicionar os líquidos:**\n   - Adicione o ovo, o queijo branco ralado e o óleo (se usar).\n   - Misture até formar uma massa homogênea.\n\n3. **Formar os pães:**\n   - Coloque a massa em formas de pão de queijo, ou em formas",
+      "fim": "length"
+    },
+    {
+      "pergunta": "Explique em um parágrafo como funciona uma usina hidrelétrica.",
+      "pecas": 166,
+      "texto": "Uma usina hidrelétrica converte a energia cinética da água em eletricidade, utilizando a força da corrente da água para gerar energia. Essa energia é obtida a partir de represas, que retêm a água em um reservatório acima de uma barragem, criando uma queda d'água. Quando a água é liberada, ela passa por turbinas, que giram em resposta à força da corrente, movendo geradores que produzem eletricidade. A energia gerada é então transmitida para as redes elétricas, fornecendo energia limpa e renovável. O processo é sustentável, dependendo da disponibilidade de água e de uma queda adequada para o funcionamento eficiente da usina.",
+      "fim": "stop"
+    },
+    {
+      "pergunta": "Dê três dicas para economizar energia em casa.",
+      "pecas": 195,
+      "texto": "Claro! Aqui estão três dicas para economizar energia em casa:\n\n1. **Desligar aparelhos quando não estiverem em uso** – Por exemplo, desligar a TV, o computador e outros dispositivos quando não estiverem sendo usados, para evitar o \"vazio\" de energia (energia consumida mesmo quando o aparelho está desligado).\n\n2. **Usar lâmpadas LED** – As lâmpadas LED são muito mais eficientes em termos de consumo de energia em comparação com as lâmpadas tradicionais, duram muito mais e geram menos calor.\n\n3. **Aproveitar a iluminação natural** – Usar janelas bem iluminadas durante o dia e minimizar o uso de lâmpadas artificialas, o que ajuda a reduzir o consumo de energia elétrica.",
+      "fim": "stop"
+    },
+    {
+      "pergunta": "Conte em um parágrafo a história do Brasil colônia.",
+      "pecas": 254,
+      "texto": "O Brasil colônia foi um período de mais de três séculos, entre o início do contato europeu em 1500 e a Independência em 1822, marcado pelo domínio português sobre o território. Durante esse tempo, o país foi uma extensão da葡萄牙, integrada ao Império Português, com a capital em Rio de Janeiro. A economia do Brasil colônia era baseada na extração de recursos naturais, especialmente o açúcar, o café, o ouro e a prata, que foram exportados para as metrópolis europeias. A sociedade estava estratificada, com a elite europeia e os escravizados negros, que foram trazidos para a colônia para trabalhar nas plantações e nas minas. A colonização também trouxe culturas, religiões e instituições portuguesas, que influenciaram a formação da identidade brasileira. Apesar das desigualdades e da opressão, o período foi fundamental para o desenvolvimento do país, embasando sua cultura, religião e instituições modernas.",
+      "fim": "stop"
+    },
+    {
+      "pergunta": "O que é uma capivara e onde ela vive?",
+      "pecas": 400,
+      "texto": "A **capivara** (ou **capybara**) é o maior mamífero nativo da América do Sul e o maior dos lagomorfos (grupo que inclui coelhos, zucchinis e outras espécies semelhantes). Sua cientifica é **Hydrochoerus hydrochoerus**.\n\n### Características:\n- **Tamanho**: Pode atingir até 1,2 metros de comprimento e pesar cerca de 25 kg.\n- **Cores**: Geralmente é de cor marrom-creme, com manchas escuras.\n- **Patas**: Possui patas robustas e longas, adaptadas para caminhar em terrenos acidentados.\n- **Dentes**: Tem dentes grandes e fortes, usados para comer plantas e raízes.\n- **Inteligência**: É um animal bastante inteligente e social, podendo viver em grupos.\n\n### Habitat:\nA capivara vive principalmente em **ambientes aquáticos** e **terrestres**. Elas se beneficiam de:\n- **Rios, lagos e rios** (onde se hidrata e alimenta).\n- **Florestas tropicais** e **savanas tropicais** (onde encontram plantas e raízes).\n- **Áreas com vegetação densa** e **águas doce**.\n\n### Distribuição geográfica:\nA capivara é nativa da **América do Sul**, especialmente:\n- **Brasil** (mais comum no Nordeste e no Sudeste).\n- **Pará** (no Amazonas).\n- **Argentina**, **Paraguai**, **Uruguai**, **Colômbia**, **Venezuela**, **Equador**, **Peru**, **Bolívia**, **Chile**,",
+      "fim": "length"
+    },
+    {
+      "pergunta": "Explique em um parágrafo o que é inteligência artificial.",
+      "pecas": 169,
+      "texto": "A inteligência artificial (IA) é a capacidade de máquinas ou sistemas de processar informações, aprender de experiências e tomar decisões com base em dados, em simulação de processos cognitivos humanos como raciocínio, percepção, linguagem e resolução de problemas. A IA busca replicar as funcionalidades do cérebro humano em sistemas computacionais, permitindo automação, análise complexa de grandes volumes de dados e execução de tarefas que antes exigiam habilidades humanas. Através de algoritmos e modelos computacionais, a IA é aplicada em diversos campos, desde saúde e finanças até automação industrial e comunicação, transformando continuamente a forma como a humanidade interage com a tecnologia.",
+      "fim": "stop"
+    }
+  ],
+  "medidoEm": "2026-12-26"
+}

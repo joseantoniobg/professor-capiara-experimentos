@@ -1,0 +1,77 @@
+{
+ "comando": "uv run experimentos/medir_vertices.py",
+ "data": "2026-12-26",
+ "duracaoS": 3.54,
+ "saida": 0,
+ "maquina": {
+  "chip": "NVIDIA GeForce RTX 5080",
+  "memoriaGB": 16,
+  "nucleos": 32
+ },
+ "linhas": [
+  {
+   "t": 0.56,
+   "texto": "um objeto de 56602 vértices, 1000 cópias: 56,6 milhões de vértices"
+  },
+  {
+   "t": 3.06,
+   "texto": "  um núcleo do processador: 35,06 ms"
+  },
+  {
+   "t": 3.06,
+   "texto": "  processador inteiro: 28,24 ms"
+  },
+  {
+   "t": 3.06,
+   "texto": "  placa: 0,77 ms"
+  },
+  {
+   "t": 3.06,
+   "texto": "  maior diferença entre os resultados: 0,00001"
+  }
+ ],
+ "amostras": [
+  {
+   "t": 0.0,
+   "cpu": 0,
+   "memMB": 6,
+   "processos": 1
+  },
+  {
+   "t": 0.5,
+   "cpu": 637,
+   "memMB": 368,
+   "processos": 3
+  },
+  {
+   "t": 1.0,
+   "cpu": 305,
+   "memMB": 977,
+   "processos": 1
+  },
+  {
+   "t": 1.51,
+   "cpu": 410,
+   "memMB": 977,
+   "processos": 1
+  },
+  {
+   "t": 2.01,
+   "cpu": 680,
+   "memMB": 977,
+   "processos": 1
+  },
+  {
+   "t": 2.53,
+   "cpu": 1156,
+   "memMB": 1033,
+   "processos": 1
+  },
+  {
+   "t": 3.03,
+   "cpu": 978,
+   "memMB": 1682,
+   "processos": 1
+  }
+ ]
+}

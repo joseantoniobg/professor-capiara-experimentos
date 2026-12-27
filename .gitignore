@@ -9,3 +9,4 @@ difusao/dados/**/*.jpg
 redes/dados/digitos/
 redes/dados/miniatura/
 redes/dados/pesos/
+gpus/dados/desenho.npy

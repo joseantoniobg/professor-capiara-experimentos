@@ -10,6 +10,6 @@ uv run texto.py ligar
 ```
 
 - Modelo: `stable-diffusion-v1-5/stable-diffusion-v1-5` (licença CreativeML Open RAIL-M). São uns 2 GB de download.
-- Leitor de texto: `openai/clip-vit-large-patch14`.
+- Leitor de texto: `openai/clip-vit-large-patch14` (licença MIT).
 - A foto real usada para mostrar a imagem se desfazendo em ruído é do Pixabay e [não vem junto](https://pixabay.com/photos/capybara-rodent-animal-big-mammal-4180603/). Baixe e salve em `difusao/dados/capivara-original.jpg` para rodar `foto`, `direto` e `camadas.py`.
 - As imagens geradas também ficam de fora, pelo tamanho; com as mesmas sementes, saem parecidas.
