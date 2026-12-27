@@ -1,5 +1,7 @@
 # Por que a IA roda em placa de vídeo?
 
+[![Fractal de Julia em azul e amarelo, o desenho calculado no teste](wallpaper.png)](wallpaper.png)
+
 Os testes do vídeo [Como funciona uma placa de vídeo](https://youtu.be/cqTAGdXAfk0): a mesma conta feita pelo processador e pela placa, em CUDA, e um modelo de IA respondendo uma pergunta por vez e trinta e duas juntas.
 
 | Medida (26/12/2026) | Processador inteiro | Placa |
@@ -11,6 +13,8 @@ Os testes do vídeo [Como funciona uma placa de vídeo](https://youtu.be/cqTAGdX
 | Multiplicar tabelas de 8.192 × 8.192 | 0,84 s | 0,026 s |
 
 Em serviço pequeno, o processador ganha.
+
+**O desenho lá de cima** é o do teste: um fractal de Julia com 2.073.600 pontos, cada um calculado por conta própria. O processador levou 6,07 ms e a placa, 0,19 ms. A imagem é a que saiu da placa, colorida depois; a original, em cinza, está em `dados/desenho.png`. Pode [baixar em 1920 × 1080](wallpaper.png) e usar como papel de parede.
 
 | Qwen3-4B respondendo na placa | Uma pergunta por vez | 32 ao mesmo tempo |
 |---|---|---|
