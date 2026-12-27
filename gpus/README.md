@@ -14,7 +14,7 @@ Os testes do vídeo [Como funciona uma placa de vídeo](https://youtu.be/cqTAGdX
 
 Em serviço pequeno, o processador ganha.
 
-**O desenho lá de cima** é o do teste: um fractal de Julia com 2.073.600 pontos, cada um calculado por conta própria. O processador levou 6,07 ms e a placa, 0,19 ms. A imagem é a que saiu da placa, colorida depois; a original, em cinza, está em `dados/desenho.png`. Pode [baixar em 1920 × 1080](wallpaper.png) e usar como papel de parede.
+**O desenho lá de cima** é o do teste: um fractal de Julia com 2.073.600 pontos, cada um calculado por conta própria. O processador levou 6,07 ms e a placa, 0,19 ms. A imagem é a que saiu da placa, colorida depois; a original, em cinza, está em `dados/desenho.png`. Pode baixar e usar como papel de parede: [1920 × 1080](wallpaper.png), a do teste, ou [4K, 3840 × 2160](wallpaper-4k.png), calculada depois num notebook com a mesma conta e as mesmas cores.
 
 | Qwen3-4B respondendo na placa | Uma pergunta por vez | 32 ao mesmo tempo |
 |---|---|---|
